@@ -10,8 +10,33 @@ Z tego repozytorium powstają:
 
 Gotowe pliki: [najnowsze wydanie](https://github.com/filimonov/hpmor-pl/releases/latest).
 
-Przekład jest maszynowy, nieoficjalny i nieautoryzowany. Powstał dla
-przyjemności, nie dla zysku, i nie jest na sprzedaż.
+## Zanim zaczniesz czytać
+
+Zrobiłem ten przekład dla siebie i rodziny, a trochę też z ciekawości, co
+potrafi sztuczna inteligencja. Wyszło chyba całkiem znośnie, więc się dzielę.
+Jeśli ci się spodoba, bardzo się cieszę. Jeśli nie, nie miej żalu: zwrotów nie
+przyjmuję, bo niczego nie sprzedaję.
+
+Coś zgrzyta? [Zgłoś uwagę](https://github.com/filimonov/hpmor-pl/issues) albo
+przyślij pull request z poprawką.
+
+A teraz to samo głosem profesor McGonagall:
+
+* **Projekt jest niekomercyjny i nieoficjalny.** Nie jest powiązany z J. K.
+  Rowling, Eliezerem Yudkowskym, wydawnictwem Media Rodzina, Warner Bros. ani
+  innymi uprawnionymi. Nikt z nich go nie zatwierdził.
+* **Prawa pozostają przy właścicielach.** Prawa do świata Harry’ego Pottera,
+  jego postaci, nazw i znaków oraz do książek i ich polskich przekładów należą
+  do J. K. Rowling i innych uprawnionych, a prawa do tekstu „Harry Potter and
+  the Methods of Rationality” do Eliezera Yudkowsky’ego. Nie roszczę sobie do
+  nich żadnych praw i nie udzielam na nie licencji. Metody racjonalności nie
+  należą do nikogo.
+* **Tekst udostępniam takim, jaki jest, bez żadnej gwarancji.** Przełożyła go
+  maszyna i mogą w nim być błędy. W granicach dozwolonych przez prawo nie
+  odpowiadam za skutki korzystania z niego, w tym za nieudane zaklęcia.
+* **Masz prawa do któregoś z tych utworów i zastrzeżenia do projektu?** Napisz
+  w [zgłoszeniach](https://github.com/filimonov/hpmor-pl/issues), a zajmę się
+  tym i w razie potrzeby usunę sporny materiał.
 
 ## Autorzy i podziękowania
 
