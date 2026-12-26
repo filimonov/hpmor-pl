@@ -8,9 +8,33 @@
 \newcommand{\abbrev}[1]{\textsc{\MakeLowercase{#1}}\xspace}
 
 % Common abbreviations
-\newcommand{\am}{~a.m.\xspace}
-\renewcommand{\pm}{~p.m.\xspace}
-\newcommand{\SPHEW}{\abbrev{SPHEW}}
+% Polish text writes times as 7.24 or in words, so these print nothing.
+\newcommand{\am}{}
+\renewcommand{\pm}{}
+% Optional argument: the inflected form, e.g. \SPHEW[HECY]
+\newcommand{\SPHEW}[1][HECA]{\abbrev{#1}}
+
+% Dialogue: \dial Dobrze.  Starts a new paragraph with the opening dash.
+\DeclareRobustCommand{\dial}{\par—~\ignorespaces}
+
+% Chapter numbers in words: \hpordinal{23} gives “dwudziesty trzeci”. Expandable, 1–199.
+\makeatletter
+\newcommand*{\hpordinal}[1]{\expandafter\hpordinal@\expandafter{\the\numexpr#1\relax}}
+\def\hpordinal@#1{%
+  \ifnum#1>100 sto \hpordinal{#1-100}%
+  \else\ifnum#1=100 setny%
+  \else\ifnum#1<20 \hpordinalunit{#1}%
+  \else
+    \ifcase\numexpr(#1-5)/10\relax\or\or dwudziesty\or trzydziesty\or czterdziesty\or
+      pięćdziesiąty\or sześćdziesiąty\or siedemdziesiąty\or osiemdziesiąty\or dziewięćdziesiąty\fi
+    \hpordinaltail{\the\numexpr#1-10*((#1-5)/10)\relax}%
+  \fi\fi\fi}
+\def\hpordinaltail#1{\ifnum#1=0 \else\space\hpordinalunit{#1}\fi}
+\def\hpordinalunit#1{\ifcase#1 zerowy\or pierwszy\or drugi\or trzeci\or czwarty\or piąty\or
+  szósty\or siódmy\or ósmy\or dziewiąty\or dziesiąty\or jedenasty\or dwunasty\or trzynasty\or
+  czternasty\or piętnasty\or szesnasty\or siedemnasty\or osiemnasty\or dziewiętnasty\fi}
+\makeatother
+
 % Tone of voice
 \newcommand{\shout}[1]{\textsc{#1}}
 \newcommand{\scream}[1]{\MakeUppercase{#1}}
@@ -40,18 +64,19 @@
 \newcommand{\spell}[1]{{\Star}\emph{#1}{\Star}}
 
 % Author’s notes
-% \newcommand{\authorsnotefootnotemark}{\footnotemark}
-% \newcommand{\authorsnotetext}[1]{\footnotetext{Author’s note: #1}}
-\newcommand{\authorsnotefootnotemark}{}
-\newcommand{\authorsnotetext}[1]{}
+\newcommand{\authorsnotefootnotemark}{\footnotemark}
+\newcommand{\authorsnotetext}[1]{\footnotetext{#1 (Przyp.~autora)}}
 
 % McGonagall's board
 \newcommand{\McGonagallWhiteBoard}[1]{%
   \begin{center}
     \newsavebox{\hpbox}%
-    \fontspec[ExternalLocation,Color=AA0000]{Florante}
+    \fontspec[ExternalLocation,Color=AA0000]{Kalam-Regular.ttf}
     \savebox{\hpbox}{\MakeUppercase{#1}}
     \vspace{0.5ex}
+    \ifdim\wd\hpbox>\linewidth
+      \savebox{\hpbox}{\resizebox{\linewidth}{!}{\MakeUppercase{#1}}}%
+    \fi
     \usebox{\hpbox}
     \settowidth{\versewidth}{\usebox{\hpbox}}
     \vskip -1ex
@@ -89,7 +114,7 @@
 % Letters / writtenNote
 
 \newenvironment{writtenNote}{%
-\fontspec[ExternalLocation]{Graphe_Alpha_alt.ttf}\scriptsize%
+\fontspec[ExternalLocation]{Charm-Regular.ttf}\normalsize%
 \renewcommand{\emph}{\uline}%
 \vskip .1\baselineskip plus .1\baselineskip minus .1\baselineskip%
 \begin{adjustwidth}{\parindent}{\parindent}%
@@ -104,33 +129,38 @@
 
 % \letterAddress
 \newcommand{\letterAddress}[1]{%
-\pagebreak[1]\fontspec[ExternalLocation]{Graphe_Alpha_alt.ttf}%
-\scriptsize#1\nopagebreak[4]\par%
+\pagebreak[1]\fontspec[ExternalLocation]{Charm-Regular.ttf}%
+\normalsize#1\nopagebreak[4]\par%
 }
 
 % \letterClosing
 \newcommand{\letterClosing}[2][\vskip 1\baselineskip]{%
-\nopagebreak[4]\fontspec[ExternalLocation]{Graphe_Alpha_alt.ttf}%
-\par\scriptsize#1%
+\nopagebreak[4]\fontspec[ExternalLocation]{Charm-Regular.ttf}%
+\par\normalsize#1%
 \par\nopagebreak[5]#2%
 }
 
 
 % PartChapters
-% \partchapter{The Stanford Prison Experiment}{TSPE}{XIII}{Aftermaths}
-% TOC: TSPE part XIII: Aftermaths
-% Page header: The Stanford Prison Experiment XIII: \\? Aftermaths
-% Title: The Stanford Prison Experiment, Part XIII: \\? Aftermaths
+% \partchapter{Stanfordzki eksperyment więzienny}{I}
+% \namedpartchapter{Stanfordzki eksperyment więzienny}{SEW}{XIII}{Pokłosie}
+% TOC: SEW, część XIII: Pokłosie
+% Page header: Stanfordzki eksperyment więzienny XIII: Pokłosie
+% Title: Stanfordzki eksperyment więzienny, część XIII: Pokłosie
+% A part named “Finał” is printed without “część”.
+\makeatletter
+\newcommand{\hppart}[2]{\ifnum\strcmp{#2}{Finał}=\z@ finał\else część#1#2\fi}
+\makeatother
 \newcommand{\partchapter}[3][\relax]{%
-	\chapter[\texorpdfstring{#2, \abbrev{part #3}}{#2, part #3}]%
-		[#2 #3]{#2, Part~#3#1}}
+	\chapter[\texorpdfstring{#2, \abbrev{\hppart{ }{#3}}}{#2, \hppart{ }{#3}}]%
+		[#2 #3]{#2, \hppart{~}{#3}#1}}
 \newcommand{\namedpartchapter}[5][\relax]{%
 	\chapter[%
 			\texorpdfstring{%
-				\abbrev{#3, part #4}: #5}{%
-				#3, part #4: #5}][%
+				\abbrev{#3, \hppart{ }{#4}}: #5}{%
+				#3, \hppart{ }{#4}: #5}][%
 			\mbox{#2 #4:} \mbox{#5}]{%
-			#2, Part~#4:\protect\linebreak[1] #5#1}%
+			#2, \hppart{~}{#4}:\protect\linebreak[1] #5#1}%
 }
 
 % Hanging paras for play scripts (used in Omake IV)

@@ -31,9 +31,16 @@
 % Page header
 %
 \usepackage{graphicx} % for \reflectbox
+% Long Polish titles take two lines in a smaller size.
+\newsavebox{\hprunningbox}
+\newcommand{\hprunningtitle}[1]{%
+	\sbox{\hprunningbox}{\hpfont\textls[50]{#1}}%
+	\parbox{104mm}{\centering
+		\ifdim\wd\hprunningbox>104mm \footnotesize\fi
+		\hpfont\textls[50]{#1}}}
 \makeevenhead{headings}{\Stars}{
 	\hpfont\hyperref[contents]{\textls[50]{\rightmark}}}{\reflectbox{\Stars}}
-\makeoddhead{headings}{\Stars}{\parbox{97mm}{\centering\hpfont\textls[50]{\leftmark}}}{\reflectbox{\Stars}}
+\makeoddhead{headings}{\Stars}{\hprunningtitle{\leftmark}}{\reflectbox{\Stars}}
 \renewcommand*{\sectionmark}[1]{}
 
 
@@ -50,12 +57,28 @@
 %
 % Custom chapter style
 %
+% \hpwidestword{font}{title} sets \hpwordwidth.
+\newlength{\hpwordwidth}
+\ExplSyntaxOn
+\newcommand{\hpwidestword}[2]{
+	\setlength{\hpwordwidth}{0pt}
+	\seq_set_split:Nnn \l_tmpa_seq { ~ } {#2}
+	\seq_map_inline:Nn \l_tmpa_seq {
+		\sbox{\hprunningbox}{#1\textls[50]{\MakeUppercase{##1}}}
+		\dim_set:Nn \hpwordwidth { \dim_max:nn { \hpwordwidth } { \wd\hprunningbox } }
+	}
+}
+\ExplSyntaxOff
+
 \makeatletter
+% “pierwszy” in the main text, “A” in the appendices.
+\newcommand*{\hpchapternumber}{\ifanappendix\thechapter\else\hpordinal{\value{chapter}}\fi}
 \makechapterstyle{evans}{%
 	\renewcommand*{\partnamefont}{\hpfont\huge}
 	\renewcommand*{\partnumfont}{\partnamefont}
 	\renewcommand*{\parttitlefont}{\hpfont\Huge}
-	\renewcommand*{\chapnamefont}{\hpfont\large}
+	% \large is too wide for “rozdział dziewięćdziesiąty dziewiąty”.
+	\renewcommand*{\chapnamefont}{\hpfont\fontsize{13}{16}\selectfont}
 	\renewcommand*{\chapnumfont}{\chapnamefont}
 	\renewcommand*{\chaptitlefont}{\hpfont\huge}
 
@@ -65,7 +88,7 @@
 
 	\renewcommand*{\printchapternum}{%
 		\chapnumfont \hyperref[contents]{\textls[30]{
-\IfInteger{\thechapter}{\NUMBERstring{chapter}}{\thechapter}
+\MakeUppercase{\hpchapternumber}%
 }}}
 
 	\renewcommand*{\printchaptername}{%
@@ -73,19 +96,22 @@
 	}
 
 	\renewcommand*{\printchaptertitle}[1]{%
-		\vskip 0pt\begin{center}\chaptitlefont \textls[50]{\MakeUppercase{##1}}\end{center}\par
+		% Titles are not hyphenated; if a word is wider than the page, use a smaller size.
+		\hpwidestword{\chaptitlefont}{##1}%
+		\vskip 0pt\begin{center}\hyphenpenalty=10000 \chaptitlefont
+			\ifdim\hpwordwidth>\linewidth\fontsize{19}{24}\selectfont\fi
+			\textls[50]{\MakeUppercase{##1}}\end{center}\par
 	}
 
 	\renewcommand*{\chaptermark}[1]{
 		\markboth{
                   \MakeUppercase{##1}
                 }{
-		  \MakeUppercase{\chaptername}~
-                    \thechapter
+		  \MakeUppercase{\@chapapp\ \hpchapternumber}%
                 }
         }
 
-	\renewcommand*{\tocmark}{\markboth{}{\MakeUppercase{Contents}}}
+	\renewcommand*{\tocmark}{\markboth{}{\MakeUppercase{\contentsname}}}
 	\renewcommand{\tocheadstart}{\chapterheadstart}
 	\renewcommand{\aftertoctitle}{\thispagestyle{empty}\afterchaptertitle}
 }

@@ -1,7 +1,6 @@
 % This file includes all the generic formatting for HPatMoR. This mostly entails configuring
 % the memoir package, though “configuring” on occasion means “completely messing it up”.
 
-\RequirePackage{fmtcount}
 \RequirePackage{calc}
 
 % Fonts used generally (specific fonts used only once or twice are not here).
@@ -16,7 +15,7 @@
 , SmallCapsFont=AlegreyaSC-Regular
 ]{Alegreya}
 
-\newfontface\hpfont[ExternalLocation]{Lumos}
+\newfontface\hpfont[ExternalLocation]{LumosPL}
 \newfontface\ptsansi[ExternalLocation]{AlegreyaSans-Italic}
 
 % Drop-caps at start of chapters
@@ -25,30 +24,41 @@
 \renewcommand{\DefaultLoversize}{.2}
 \renewcommand{\DefaultLraise}{0.1}
 
-% Extend lettrine cutout when more than one paragraph goes alongside the drop-cap
-% Copied, with different macro names, from
-% https://tex.stackexchange.com/questions/369868/using-lettrine-with-short-paragraphs
-\newcount\hplettrinecount
+% Continue the drop-cap cutout into the following paragraphs when the first one is
+% too short. This runs for every paragraph, so \dial needs no special care.
+% Based on https://tex.stackexchange.com/questions/369868/using-lettrine-with-short-paragraphs
 \makeatletter
-\def\hplettrineextrapara{%
-\ifnum\prevgraf<\c@L@lines
-\hplettrinecount\z@
-\loop
-\ifnum\hplettrinecount<\prevgraf
-\advance\hplettrinecount\@ne
-\afterassignment\hplettrinedima\count@\L@parshape\relax
-\repeat
-\parshape\L@parshape
-\fi}
+\newcount\hplettrinecount
+\newcount\hplastparshape
+\newcount\hplastgraf
+\newif\ifhplettrineextra
+% Drop one line from the front of \L@parshape; the last entry is full width and stays.
+\def\hplettrinedropline{\afterassignment\hplettrinedima\count@\L@parshape\relax}
 \def\hplettrinedima{\afterassignment\hplettrinedimb\dimen@}
 \def\hplettrinedimb{\afterassignment\hplettrinedef\dimen@}
-\def\hplettrinedef#1\relax{\edef\L@parshape{\the\numexpr\count@-1\relax\space #1}}
+\def\hplettrinedef#1\relax{\xdef\L@parshape{%
+  \ifnum\count@>\@ne\the\numexpr\count@-1\relax\space #1\else 1 \z@ \the\linewidth\fi}}
+\AddToHook{para/end}{\global\hplastparshape=\parshape}
+% Saved here because TeX clears \prevgraf before para/before runs.
+\AddToHook{para/after}{\global\hplastgraf=\prevgraf}
+\AddToHook{para/before}{%
+  \global\hplettrineextrafalse
+  % \ifinner: skip boxes, such as page headers built between two paragraphs.
+  \ifinner\else\ifnum\hplastparshape>\@ne\ifnum\hplastgraf<\c@L@lines
+    \global\hplettrineextratrue
+    \hplettrinecount\z@
+    \@whilenum\hplettrinecount<\hplastgraf\do{\advance\hplettrinecount\@ne\hplettrinedropline}%
+  \fi\fi\fi
+  \global\hplastparshape\z@}
+\AddToHook{para/begin}{\ifhplettrineextra\global\hplettrineextrafalse\parshape\L@parshape\relax\fi}
 \makeatother
+% Kept because the chapters use it; the hooks above do the work.
+\newcommand{\hplettrineextrapara}{}
 \newcommand{\lettrinepara}[3][]{\lettrine[nindent=0pt,#1]{#2}{#3}}
 
-% Allow linebreaks after em-dash and hyphens, except when they’re followed by punctuation
+% Line breaks at dashes. Polyglossia handles the hyphen and uses its own classes
+% for the letters of one-letter words, hence the \polish@... rules here.
 \newXeTeXintercharclass \punctuationClass
-
 \XeTeXcharclass `\’ \punctuationClass
 \XeTeXcharclass `\‘ \punctuationClass
 \XeTeXcharclass `\“ \punctuationClass
@@ -56,9 +66,9 @@
 \XeTeXcharclass `\. \punctuationClass
 \XeTeXcharclass `\, \punctuationClass
 \XeTeXcharclass `\: \punctuationClass
+\XeTeXcharclass `\; \punctuationClass
 \XeTeXcharclass `\? \punctuationClass
 \XeTeXcharclass `\! \punctuationClass
-\XeTeXcharclass `\: \punctuationClass
 
 \newXeTeXintercharclass \digitClass
 \XeTeXcharclass `\0 \digitClass
@@ -75,15 +85,23 @@
 \newXeTeXintercharclass \dashClass
 \XeTeXcharclass `\— \dashClass % em
 \XeTeXcharclass `\– \dashClass % en
-\XeTeXcharclass `\- \dashClass % hyphen
-\XeTeXcharclass `\… \dashClass
 
 \XeTeXinterchartokenstate = 1
 
 \def\morhyphenpenalty{75}
 \exhyphenpenalty=10000
 
+\makeatletter
+% Unspaced dash before a letter: a break is allowed after the dash.
 \XeTeXinterchartoks \dashClass 0 = {\hskip 0pt\penalty \morhyphenpenalty}
+\XeTeXinterchartoks \dashClass \polish@nonsyllabicpreposition = {\hskip 0pt\penalty \morhyphenpenalty}
+
+% Spaced dash: break after it, never before it. \emergencystretch absorbs the difference.
+\newskip\hpdashskip
+\def\hptiedash{\ifhmode\ifdim\lastskip>\z@
+  \hpdashskip\lastskip\unskip\nobreak\hskip\hpdashskip\fi\fi}
+\XeTeXinterchartoks \polish@boundary \dashClass = {\hptiedash}
+\makeatother
 
 % Adjust space around lists
 \setlength{\topsep}{.5\baselineskip plus 1\baselineskip minus .5\baselineskip}
@@ -114,9 +132,82 @@
 \usepackage[normalem]{ulem}
 \usepackage{xfrac}
 \usepackage{censor}
-\usepackage[useregional]{datetime2}
 \usepackage[nopagecolor=white,pagecolor=white]{pagecolor}
 \usepackage{afterpage}
-\usepackage{gitinfo2}
 \usepackage{hyphenat}
 \usepackage{comment}
+
+% Fallback for decorative fonts without Polish letters (RingBearer, NarniaBLL,
+% Thundercats, Twilight), whose licences forbid changing the font files.
+% After \fontspec selects such a font, a missing character is printed as the base
+% letter plus an accent, or taken from Alegreya. The rest of the word is unchanged.
+\newfontface\hpfallbackfont{Alegreya-Bold.otf}
+\newXeTeXintercharclass \fallbackClass
+\makeatletter
+\newsavebox\hpfallbackbase
+\newsavebox\hpfallbackmark
+\def\hpfallbackchars{ĄĆĘŁŃÓŚŹŻąćęłńóśźż„”“’‚«»—–….,;:!?()-}
+\def\hpfallbackactivate{\expandafter\@tfor\expandafter\hpfallbackchar\expandafter:\expandafter=\hpfallbackchars\do{%
+  \expandafter\iffontchar\expandafter\font\expandafter`\hpfallbackchar\else
+    \XeTeXcharclass\expandafter`\hpfallbackchar=\fallbackClass\fi}}
+\AddToHook{cmd/fontspec/after}{\hpfallbackactivate}
+\@for\hpfallbackfrom:=0,\polish@boundary,\polish@hyphen,\polish@openpunctuation,\polish@nonsyllabicpreposition,%
+  \punctuationClass,\digitClass,\dashClass,\fallbackClass\do{%
+  \XeTeXinterchartoks\hpfallbackfrom\space\fallbackClass={\hpfallback}}
+\def\hpfallback#1{\begingroup\XeTeXinterchartokenstate=0
+  \hpfallbackcase#1Ą{A˛}Ę{E˛}ą{a˛}ę{e˛}Ć{C´}Ń{N´}Ó{O´}Ś{S´}Ź{Z´}ć{c´}ń{n´}ó{o´}ś{s´}ź{z´}Ż{Z˙}ż{z˙}Ł{L/}ł{l/}\@nil
+  \endgroup}
+\def\hpfallbackcase#1#2#3{%
+  \ifx#1#2\expandafter\@firstoftwo\else\expandafter\@secondoftwo\fi
+  {\hpfallbackcompose#3\hpfallbackend}%
+  {\hpfallbacknext#1}}
+\def\hpfallbacknext#1{\@ifnextchar\@nil{{\hpfallbackfont#1}\@gobble}{\hpfallbackcase#1}}
+\def\hpfallbackend#1\@nil{}
+\def\hpfallbackcompose#1#2{%
+  \sbox\hpfallbackbase{#1}%
+  \if#2/%
+    \sbox\hpfallbackmark{\rotatebox[origin=c]{32}{\rule{.42em}{.07em}}}%
+    \rlap{\kern-.08em\raisebox{.5\dimexpr\ht\hpfallbackbase-\ht\hpfallbackmark}{\usebox\hpfallbackmark}}%
+    \usebox\hpfallbackbase
+  \else
+    \sbox\hpfallbackmark{\hpfallbackfont#2}%
+    \if#2˛%
+      \rlap{\hbox to\wd\hpfallbackbase{\hss\usebox\hpfallbackmark}}%
+    \else
+      \rlap{\hbox to\wd\hpfallbackbase{\hss
+        \raisebox{\dimexpr\ht\hpfallbackbase-1ex}{\usebox\hpfallbackmark}\hss}}%
+    \fi
+    \usebox\hpfallbackbase
+  \fi}
+\makeatother
+
+% Some chapters would end with a few lines alone on the last page. The remedies:
+% - tight: \looseness=-1 sets a paragraph one line shorter where the spacing allows it;
+% - long: every page of the chapter holds one more line;
+% - short: every page holds one line less, so that more text reaches the last page. Twice in the list: two lines.
+% The text block is the same in all editions, so the lists serve the full PDF and the volumes.
+\newcommand*{\hptightchapters}{002,003,004,012,015,018,020,022,027,037,038,041,044,061,062,064,071,075,077,087,088,090,098,100}
+\newcommand*{\hplongchapters}{002,003,004,015,020,022,037,038,041,044,061,064,071,075,088,098,100}
+\newcommand*{\hpshortchapters}{053,083,083,116}
+\newif\ifhptight
+\newcount\hppagelines
+\AddToHook{para/begin}{\ifhptight\looseness=-1\relax\fi}
+\makeatletter
+% #1: list of chapters, #2: command to run if the current file is in it
+\newcommand*{\hpifchapterin}[2]{%
+  \@for\hplisted:=#1\do{%
+    \edef\hplisted{\detokenize{hpmor-chapter-}\hplisted\detokenize{.tex}}%
+    \edef\hpcurrent{\CurrentFile}%
+    \ifx\hplisted\hpcurrent#2\fi}}
+\newcommand*{\hpaddpagelines}[1]{%
+  \global\advance\textheight\dimexpr\baselineskip*#1\relax
+  \global\@colht\textheight \global\@colroom\textheight \global\vsize\textheight
+  \global\advance\hppagelines#1\relax}
+\AddToHook{include/before}{%
+  \hpifchapterin{\hptightchapters}{\global\hptighttrue}%
+  \hpifchapterin{\hplongchapters}{\hpaddpagelines{1}}%
+  \hpifchapterin{\hpshortchapters}{\hpaddpagelines{-1}}}
+\AddToHook{include/after}{%
+  \global\hptightfalse
+  \ifnum\hppagelines=\z@\else\edef\hpback{\number-\hppagelines}\expandafter\hpaddpagelines\expandafter{\hpback}\fi}
+\makeatother

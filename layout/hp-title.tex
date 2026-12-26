@@ -1,23 +1,23 @@
 \definecolor{gold}{rgb}{0.77,0.69,0.37}
 \newlength{\hptitlewidth}
-\newlength{\rationalh}
+\newlength{\rationalw}
 \newcommand{\hptitle}[2][\stockwidth]{%
   \setlength{\hptitlewidth}{#1}%
   \centering\color{white}%
-  \vskip 3cm\resizebox{.95\hptitlewidth}{!}{\textls[100]{HARRY POTTER AND THE}}%
-  \vskip 2mm%
+  \vskip 3cm\resizebox{.9\hptitlewidth}{!}{\textls[100]{HARRY POTTER}}%
+  \vskip 7mm%
   \color{gold}%
-  \settoheight{\rationalh}{\resizebox{.95\hptitlewidth}{!}{\textls[20]{RATIONALITY}}}
-  \resizebox{!}{\rationalh}{\textls[50]{METHODS}}%
-  \hfil\resizebox{!}{\rationalh}{\textls[50]{OF}}%
-  \vskip 2mm%
-  \resizebox{.95\hptitlewidth}{!}{\textls[20]{RATIONALITY}}%
+  % METODY is set at the size that RACJONALNOŚCI gets from its width.
+  \settowidth{\rationalw}{\textls[20]{RACJONALNOŚCI}}%
+  \scalebox{\fpeval{.95*\hptitlewidth/\rationalw}}{\textls[50]{I METODY}}%
+  \vskip 3mm%
+  \resizebox{.95\hptitlewidth}{!}{\textls[20]{RACJONALNOŚCI}}%
   \vskip 8mm%
   \color{white}%
-  \resizebox{.5\hptitlewidth}{!}{\textls[50]{\scshape{}by Eliezer Yudkowsky}}%
+  \resizebox{.5\hptitlewidth}{!}{\textls[50]{\scshape{}Eliezer Yudkowsky}}%
   \vfill%
   \textls[50]{\scshape #2}%
   \color{black}%
   \vskip 1cm\ %
 }
-\providecommand{\fullvolumetitle}[1]{Book #1: \volumetitle}
+\providecommand{\fullvolumetitle}[1]{Tom #1: \volumetitle}

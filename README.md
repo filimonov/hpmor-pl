@@ -1,204 +1,209 @@
-# Harry Potter and the Methods Of Rationality
+# Harry Potter i metody racjonalności
 
-<https://github.com/hpmor-book/hpmor>
-Maintainer: Torben Menke
+Polski przekład [„Harry Potter and the Methods of Rationality”](https://www.hpmor.com),
+popularnej powieści fanowskiej Eliezera Yudkowsky’ego, złożony w systemie LaTeX.
+Z tego repozytorium powstają:
 
-A LaTeX version of [the popular didactic fan-fiction](https://www.hpmor.com)
-by Eliezer Yudkowsky, which can make e-books in PDF, ePub and Mobi formats,
-and six PDF volumes that can be printed and bound. There are also dust
-jackets for the printable volumes.
+* cała książka w jednym pliku PDF,
+* e-book w formacie ePub,
+* sześć tomów PDF do wydrukowania i oprawienia wraz z obwolutami.
 
-See [latest release](https://github.com/hpmor-book/hpmor/releases/latest)
-for PDF and e-book downloads.
+Gotowe pliki: [najnowsze wydanie](https://github.com/filimonov/hpmor-pl/releases/latest).
 
-TeXLive 2015 or later and git are required to build the book. (Note: the
-book must be built from a git checkout.)
+Przekład jest maszynowy, nieoficjalny i nieautoryzowany. Powstał dla
+przyjemności, nie dla zysku, i nie jest na sprzedaż.
 
-Note: the Omake Files chapters (11 and 64) have been moved to the end of the
-single-file PDF. Those chapter numbers are omitted in the text, so chapter
-10 is followed by chapter 12, for example. In the six-volume PDFs, all
-chapters are renumbered to start from 1 at the start of a book, and there are
-no appendices. Some epigraphs have been omitted but are in the source files
-of the chapters.
+## Autorzy i podziękowania
 
-## Files
+* **[J. K. Rowling](https://pl.wikipedia.org/wiki/J.K._Rowling)** stworzyła Harry’ego Pottera i jego świat.
+* **[Eliezer Yudkowsky](https://www.yudkowsky.net)** napisał „Harry Potter and
+  the Methods of Rationality” i w latach 2010–2015 publikował tę powieść
+  w internecie, rozdział po rozdziale. Jest amerykańskim badaczem sztucznej
+  inteligencji, założycielem [Machine Intelligence Research Institute](https://intelligence.org).
+  O sztuce jasnego myślenia pisze na stronie [LessWrong](https://www.lesswrong.com).
+  Więcej: [Wikipedia](https://pl.wikipedia.org/wiki/Eliezer_Yudkowsky).
+* **[Andrzej Polkowski](https://pl.wikipedia.org/wiki/Andrzej_Polkowski_(t%C5%82umacz))**
+  (1939–2019) nauczył Harry’ego Pottera mówić po polsku. Przełożył wszystkie
+  siedem tomów (wydawnictwo Media Rodzina), a także „Opowieści z Narnii”,
+  „Hobbita” i wiele innych książek. Od niego ta książka uczyła się
+  polszczyzny: jego są imiona, nazwy i zaklęcia, a niektóre znajome zdania
+  powtórzono słowo w słowo. Nie mógł już jej przeczytać ani poprawić, więc
+  wszystkie potknięcia są nasze. Dziękujemy, Panie Andrzeju.
+* **[Torben Menke](https://entorb.net)** opiekuje się
+  [angielskim wydaniem w LaTeX-u](https://github.com/hpmor-book/hpmor),
+  z którego pochodzą skład, okładki i skrypty. Zapoczątkował też
+  [wydanie niemieckie](https://github.com/entorb/hpmor-de): zebrał w nim
+  i opracował przekłady kilkorga fanów.
+* **[Bogdan Butnaru](https://github.com/bogdanb)** rozpoczął wydanie angielskie
+  w 2013 roku, **[Josh Larios](https://github.com/rjl20)** rozwijał je w 2015,
+  a **[Reuben Thomas](https://github.com/rrthomas)** pracuje nad nim od 2017
+  i wniósł do niego najwięcej zmian. Pomagali im
+  [inni miłośnicy tej opowieści](https://github.com/hpmor-book/hpmor/graphs/contributors).
+* Tekst polski napisały modele Claude firmy Anthropic z udziałem modelu GPT
+  firmy OpenAI.
 
-* `hpmor.tex` - the main file
-* `layout/hp-format.tex` - mostly sets up memoir
-* `layout/hp-markup.tex` - logical markup commands used in the text
-* `chapters/` - one file per chapter, included from `hpmor.tex` and the
-  individual volumes `hpmor-N.tex`.
-* `spelling-list.txt` - a list of words used to spell-check the book.
-* `fonts/` - various fonts used
-* `latexmkrc` - configures latexmk to run LaTeX to build the PDFs.
-* `GNUMakefile` - contains targets to make a Zip of the PDFs and release
-  them to GitHub. (Mostly of interest to project maintainers.) `make all`
-  does the same as `latexmk` (see below), which may be useful for editor
-  integration (e.g. Emacs).
-* `scripts/ebook/` - e-book generation scripts
+Autorzy i licencje krojów pisma: [fonts/Licenses.md](fonts/Licenses.md).
 
-## Building the book(s)
+## O tym wydaniu
 
-If you do not want to install all requirements on your native system, you can run the build in a Docker container instead. See bottom of [Dockerfile](Dockerfile) for further info.
+* Rozdziały 11 i 64 (bonusy) przeniesiono na koniec jednotomowego pliku PDF
+  i e-booka. Ich numery pominięto, więc po rozdziale 10 następuje rozdział 12.
+* W sześciu tomach do druku nie ma bonusów. Rozdziały zachowują numerację
+  całej książki.
+* Uwagi autora z początków rozdziałów pozostały po angielsku w plikach
+  źródłowych i nie są drukowane. Wydrukowano dwa przypisy autora
+  (rozdziały 1 i 4) oraz jego pożegnanie z czytelnikami.
+* Niektóre motta pominięto w druku, ale są w plikach źródłowych rozdziałów.
+* Ostrzeżenia o treści są na początku jednotomowego pliku PDF
+  (`layout/hp-warning.tex`).
 
-* `latexmk`: Build all PDFs. (If in doubt, just run this command and do
-  something else for twenty minutes!)
-* `make all`: Build a Zip of the PDFs.
-* `latexmk hpmor`: Build the one-volume PDF `hpmor.pdf`
-* `latexmk hpmor-N`: Build one of the six individual volumes
-  `hpmor-1.pdf` to `hpmor-6.pdf`.
-* `latexmk layout/hpmor-dust-jacket-N`: produce the dust jacket for Volume N,
-  `hpmor-dust-jacket-N.pdf`. Note that this requires the corresponding
-  volume, `hpmor-N.pdf`, to have been built first.
-* `latexmk -c`: Remove files produced by building (except PDFs).
-* `latexmk -C`: Remove files produced by building (including PDFs).
+| Tom | Tytuł | Rozdziały |
+| --- | --- | --- |
+| 1 | Harry James Potter-Evans-Verres i metody racjonalności | 1–21 |
+| 2 | Harry James Potter-Evans-Verres i gry profesora | 22–37 |
+| 3 | Harry James Potter-Evans-Verres i cienie śmierci | 38–63 |
+| 4 | Hermiona Jean Granger i wezwanie feniksa | 65–85 |
+| 5 | Harry James Potter-Evans-Verres i ostatni wróg | 86–99 |
+| 6 | Harry James Potter-Evans-Verres i Kamień Filozoficzny | 100–122 |
 
-By default, the dust jackets assume 80gsm plain paper (this affects the
-thickness of the book and hence the size of the dust jacket). This can be
-configured in `layout/hp-paper-type.tex`; see `layout/papers.tex` for a
-list of papers.
+## Budowanie książki
 
-The exact sizes of dust jackets may vary; the current parameters were taken
-from a commercial printer. They can be adjusted in `hp-dust-jacket.tex` as
-desired.
+Potrzebne są git i Docker. Najpierw zbuduj obraz z TeX Live:
 
-Note that the back dust-flap is left for you to add your own text; edit
-`layout/hp-dust-jacket.tex` and search for “PUT YOUR BACK DUST-FLAP TEXT HERE!”.
-Make sure you remove the percent sign `%` at the start of the line, or your
-text will not be printed. (This is a safety feature to make sure that if you
-don’t change the text, the placeholder will not appear; instead, you’ll just
-get a blank back flap.)
+```sh
+docker build -t hpmor-pl translation
+```
 
-When producing a book with a dust jacket, you may well not want the front
-cover as well. To suppress the front cover, use the following incantation:
+Potem uruchamiaj `translation/build.sh`:
 
-`latexmk -norc -e '$options="nocover"' -r latexmkrc -g hpmor-1`
+| Polecenie | Wynik |
+| --- | --- |
+| `translation/build.sh` | `hpmor.pdf`, cała książka |
+| `translation/build.sh ebook` | `hpmor.epub`; wymaga gotowego `hpmor.pdf`, z którego bierze okładkę |
+| `translation/build.sh hpmor-N` | `hpmor-N.pdf`, tom N (od 1 do 6) |
+| `translation/build.sh layout/hpmor-dust-jacket-N` | `hpmor-dust-jacket-N.pdf`, obwoluta tomu N; wymaga gotowego `hpmor-N.pdf` |
+| `translation/build.sh 17` | `chapters/hpmor-chapter-017.pdf`, jeden rozdział |
 
-Of course, you can replace `hpmor-1` with any other volume, or leave it
-out to generate all PDFs with no cover.
+Skrypt wypisuje błędy LaTeX-a i brakujące znaki. Jeśli jakieś znajdzie, kończy
+się kodem 1.
 
-To build a single chapter, from the `chapters` directory use the command:
+Bez Dockera wystarczy TeX Live z pakietami wymienionymi w
+[translation/Dockerfile](translation/Dockerfile):
 
-`latexmk -norc -e '$chapter="N"' -r ../latexmkrc -g hpmor-chapter-NNN`
+* `latexmk`: wszystkie pliki PDF.
+* `latexmk hpmor`, `latexmk hpmor-N`, `latexmk layout/hpmor-dust-jacket-N`:
+  pojedyncze pliki.
+* `latexmk -c`: usuwa pliki pomocnicze, zostawia PDF-y.
+* `latexmk -C`: usuwa także PDF-y.
 
-Similarly, to build a single appendix or other non-chapter section, from the
-top directory use the command:
+### Wydanie na GitHubie
 
-`latexmk -norc -e '$chapterfile="FILENAME"' -r latexmkrc -g FILENAME`
+Tag `pl-v*` uruchamia [release-pl.yml](.github/workflows/release-pl.yml): testy,
+budowanie wszystkich plików i publikację wydania.
 
-## Contributing
+```sh
+git tag pl-vX.Y
+git push filimonov pl-vX.Y
+```
 
-Contributions are most welcome. These fall into the following categories:
+`filimonov` to nazwa zdalnego repozytorium `filimonov/hpmor-pl`.
 
-1. Textual corrections (where the text differs from the online original
-   unintentionally).
-2. Textual improvements: fixing straight-up errors in the English (or
-   deeper, the sense, story etc.), or “Britfixing”, i.e. replacing
-   non-British usages.
-3. Design and typography. Improvements to both the PDF and print versions of
-   the books are encouraged. See the GitHub bug-tracker for known issues;
-   also, search the sources for “FIXME”.
-4. Translations. Translations are of course most welcome! A list of known
-   translations and one or two hints are given below in the
-   [next section](#translations).
+## Druk
 
-For textual changes other than simple typo or language fixes, please
-familiarise yourself with the style guide (below).
+* **Tom i obwolutę bierz z tego samego wydania.** Szerokość grzbietu zależy od
+  liczby stron.
+* **Papier:** domyślnie zwykły, 80 g/m². Zmienisz go w
+  `layout/hp-paper-type.tex`; lista papierów jest w `layout/papers.tex`.
+* **Wymiary obwoluty** pochodzą z drukarni, z której korzystali twórcy wydania
+  angielskiego. Inna drukarnia może wymagać innych; zmienisz je w
+  `layout/hp-dust-jacket.tex`.
+* **Teksty na skrzydełkach** są w tym samym pliku, w elementach `front flap`
+  i `back flap`.
+* **Tom bez okładki**, na przykład do oprawy z obwolutą:
 
-The preferred way to submit any improvement is as a GitHub pull request.
-Textual corrections can also be submitted as issues in the issue tracker, or
-by email to the maintainer.
+  ```sh
+  docker run --rm --user "$(id -u):$(id -g)" -e HOME=/tmp -v "$PWD:/app" -w /app \
+      hpmor-pl latexmk -norc -e '$options="nocover"' -r latexmkrc -g hpmor-1
+  ```
 
-For the GitHub URL, and email address of the maintainer, see above.
+  Zamiast `hpmor-1` podaj inny tom.
 
-## Style guide
+## Pliki
 
-### Spelling
+* `hpmor.tex`, `hpmor-1.tex` … `hpmor-6.tex`: cała książka i tomy.
+* `chapters/`: jeden plik na rozdział.
+* `layout/hp-format.tex`: ustawienia składu (klasa memoir).
+* `layout/hp-markup.tex`: polecenia używane w tekście.
+* `layout/hp-intro.tex`, `layout/hp-colophon.tex`: strony tytułowe i stopka redakcyjna.
+* `layout/hp-polkowski.tex`: strona poświęcona Andrzejowi Polkowskiemu.
+* `fonts/`: kroje pisma. Polskie znaki dodaje `scripts/make_polish_fonts.py`.
+* `latexmkrc`: konfiguracja `latexmk`.
+* `translation/`: warsztat przekładu.
+  * `glossary.tsv`: słownik nazw i terminów; rozstrzyga w razie wątpliwości.
+  * `style.md`: zasady stylu i formy grzecznościowe.
+  * `continuity.md`: powtarzające się zdania i ukryte wskazówki. **Zdradza całą fabułę.**
+  * `glosy/`: jak mówią poszczególni bohaterowie. **Zdradza fabułę.**
+  * `tools/`: testy i skrypt budujący e-book.
 
-When spell-checking, use `spelling-list.txt` instead of your personal
-dictionary, so the results are less dependent on your setup. (The system
-dictionary can still of course vary from one setup to another.)
+`spelling-list.txt`, `GNUmakefile` i `scripts/ebook/` należą do wydania
+angielskiego. Polskie wydanie ich nie używa.
 
-Words that are standard English or part of the Harry Potter universe, or are
-otherwise of “global” relevance should be added to `spelling-list.txt`.
-Exclamations (“Eeeehhhh”) and other one-offs should be added to the per-file
-word lists. (There’s obviously something of a grey area in the middle, e.g.
-one-off references to various real and fictional people.)
+## Poprawki
 
-Emacs users benefit from a `.dir-locals.el` that automatically sets up
-`spelling-list.txt` as the personal dictionary for all HPMOR files.
+Zgłaszaj zdania, które brzmią nienaturalnie, i niezgodności z polskimi
+wydaniami „Harry’ego Pottera”. Wystarczy cytat i numer rozdziału.
 
-### Chapter headings
+Zanim zmienisz tekst:
 
-Chapters that aren’t part of a continuing series look like this:
+1. Porównaj zdanie z oryginałem. Żart, aluzja i dwuznaczność muszą przetrwać.
+2. Sprawdź nazwy w `translation/glossary.tsv`, a powtarzające się zdania
+   w `translation/continuity.md`.
+3. Uruchom testy:
 
-`\chapter{The Fundamental Attribution Error}`
+   ```sh
+   python3 translation/tools/check.py 017   # jeden rozdział; bez numeru wszystkie
+   python3 -m pytest -q translation
+   ```
 
-Chapters that are part of a continuing series look like one of these:
+`check.py` porównuje rozdziały z angielskimi z gałęzi `origin/main`, więc
+gałąź `main` musi zawierać wydanie angielskie.
 
-`\partchapter{Working in Groups}{I}`
+Błędy angielskiego tekstu i składu zgłaszaj w
+[repozytorium angielskim](https://github.com/hpmor-book/hpmor/issues).
 
-`\namedpartchapter{Self-Actualization}{SA}{VIII}{The Sacred and the Mundane}`
+## Zasady składu
 
-The first is pretty simple; it’s just the title of the chapter followed by
-which part it is.
+Używaj poleceń z `layout/hp-markup.tex` zamiast bezpośredniego formatowania,
+na przykład `\shout` zamiast `\textsc`.
 
-The second looks like the title of the chapter, then the abbreviation for
-the title of the chapter, then the part, then the title of the part.
+**Dialogi** zaczynają się od pauzy: `—~` na początku akapitu albo `\dial`, gdy
+kwestia następuje zaraz po narracji.
 
-### First sentences
+    Harry łypnął gniewnie na rodziców.
+    \dial Zgłaszam sprzeciw sumienia…
 
-Normally, a chapter starts like this:
+**Tytuły rozdziałów:** pojedynczy, część cyklu, część cyklu z własnym tytułem.
 
-`\lettrine{P}{adma} Patil had finished`
+    \chapter{Tytuł}
+    \partchapter{Tytuł cyklu}{I}
+    \namedpartchapter{Tytuł cyklu}{SKRÓT}{VIII}{Tytuł części}
 
-That creates the large initial letter.
+**Początek rozdziału** ma inicjał. Gdy rozdział zaczyna się od dialogu, użyj
+`\lettrinepara`.
 
-If the first paragraph of the chapter is all italics, though, it looks like
-this:
+    \lettrine{P}{adma} Patil…
+    \lettrinepara[ante=—~]{D}{obry} Boże — powiedział barman…
 
-    \begin{em}\lettrine{T}{he} red jet of fire took Hannah full in the
-    [...]
-    blazing green spirals brought down their foe’s Shield Charm.\par\end{em}
+Jeśli cały pierwszy akapit jest kursywą, obejmij go razem z inicjałem
+środowiskiem `em` i zakończ `\par`.
 
-### Sections
+**Śródtytuły:** `\section{…}`. Nagłówki gazet, listy i inne szczególne elementy
+mają własne polecenia; wzorów szukaj w rozdziałach, w których występują.
 
-`\section{Final Aftermath:}`
+## Inne przekłady tego wydania
 
-### Miscellaneous
-
-There are some other things relating to newspaper headlines and such; check
-the chapters they appear in for the appropriate markup.
-
-### Markup
-
-These are macros defined in `layout/hp-markup.tex`. You should glance
-through that file to see what commands are available, and use them instead
-of direct markup; for example `\shout` rather than `\textsc`.
-
-## Translations
-
-To translate the book, it is recommended to fork this repository, and check
-back from time to time for updates. Also, do open an issue or PR against
-this file to add the translation!
-
-It is recommended to use `polyglossia` (not `babel`).
-
-### Known translations
-
-Note: there are other translations of HPMOR; here are listed only
-translations of this edition.
-
-* French: [kamaradclimber/hpmor](https://github.com/kamaradclimber/hpmor) and [yeKcim/hpmor](https://github.com/yeKcim/hpmor)
-* [German](https://github.com/entorb/hpmor-de)
-* [Vietnamese](https://github.com/MarkKoro/hpmor-vietnamese)
-* [Esperanto](https://github.com/norwd/hpmor) (in progress)
-
-<!--  LocalWords:  hpmor tex hp txt latexmkrc latexmk GNUMakefile 80gsm '
- -->
-<!--  LocalWords:  norc nocover N' NNN chapterfile FILENAME' Britfixing dir
- -->
-<!--  LocalWords:  Eeeehhhh el partchapter namedpartchapter lettrine adma
- -->
-<!--  LocalWords:  textsc
- -->
+* francuski: [kamaradclimber/hpmor](https://github.com/kamaradclimber/hpmor)
+  i [yeKcim/hpmor](https://github.com/yeKcim/hpmor)
+* [niemiecki](https://github.com/entorb/hpmor-de)
+* [wietnamski](https://github.com/MarkKoro/hpmor-vietnamese)
+* [esperanto](https://github.com/norwd/hpmor) (w toku)

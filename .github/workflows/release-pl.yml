@@ -1,0 +1,100 @@
+---
+# Builds the Polish book, print volumes, dust jackets and e-book, and publishes them as a release.
+# Trigger: push a tag such as pl-v1.0.
+
+name: Polish Release
+
+on:
+  push:
+    tags: ["pl-v*"]
+
+permissions: {}
+
+jobs:
+  check:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          fetch-depth: 0  # check.py compares with the English chapters on origin/main
+          persist-credentials: false
+
+      - name: Python set up
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with:
+          python-version-file: .python-version
+
+      - name: Check chapters and tools
+        run: |
+          python3 translation/tools/check.py
+          pip install --quiet pytest
+          python3 -m pytest -q translation
+
+  build:
+    needs: check
+    runs-on: ubuntu-26.04
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    strategy:
+      matrix:
+        target: [book, "1", "2", "3", "4", "5", "6"]
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Build image
+        run: docker build --quiet --tag hpmor-pl translation
+
+      - name: Build book and e-book
+        if: matrix.target == 'book'
+        run: |
+          translation/build.sh
+          translation/build.sh ebook
+
+      - name: Build volume and dust jacket
+        if: matrix.target != 'book'
+        env:
+          VOLUME: ${{ matrix.target }}
+        run: |
+          translation/build.sh "hpmor-$VOLUME"
+          translation/build.sh "layout/hpmor-dust-jacket-$VOLUME"
+
+      - name: Upload files
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7.0.2
+        with:
+          name: pl-${{ matrix.target }}
+          path: |
+            hpmor*.pdf
+            hpmor.epub
+          retention-days: 14
+
+  release:
+    needs: build
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Download files
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333  # v8.0.2
+        with:
+          pattern: pl-*
+          merge-multiple: true
+
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          ls -l
+          gh release create "$TAG" --verify-tag --title "Harry Potter i metody racjonalności ($TAG)" \
+            --notes "hpmor.pdf: cała książka. hpmor.epub: czytnik. hpmor-1…6.pdf: tomy do druku, hpmor-dust-jacket-1…6.pdf: ich obwoluty." \
+            hpmor*.pdf hpmor.epub

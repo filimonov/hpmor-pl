@@ -7,24 +7,37 @@
 \usepackage{fontspec}		% For the many fonts
 \usepackage{xunicode}
 
+% Hyphenation, captions and dates. Also ties one-letter words to the next word
+% (vlna) and repeats a hyphen at the start of the next line (splithyphens).
+\usepackage{polyglossia}
+\setmainlanguage{polish}
+
 \usepackage{xstring}
 
 \usepackage{eso-pic,picture}
 
 \usepackage[bookmarks=true,unicode=true,pdfborder={0 0 0},
-	pdftitle={Harry Potter and the Methods of Rationality},
+	pdftitle={Harry Potter i metody racjonalności},
 	pdfauthor={Eliezer Yudkowsky}, breaklinks={true},
-	pdfkeywords={Harry Potter, rationality, hpmor},pdfencoding=auto
+	pdflang={pl-PL},
+	pdfkeywords={Harry Potter, racjonalność, hpmor},pdfencoding=auto
 ]{hyperref}
 
 \input{layout/hp-format}
 \input{layout/hp-markup}
 
-\hyphenation{Her-mi-o-ne Gran-ger bru-shes Gryf-fin-dor Le-strange
-some-where which-ev-er Hog-warts re-pli-cat-ed ran-dom sta-tis-ti-cal
-Wi-zen-gam-ot an-aly-se an-aly-sis remem-ber Sly-the-rin Sly-the-rins
-Se-ve-rus Mc-Gon-a-gall Dum-ble-do-re Quir-rell Mal-foy}
-
+% English names that the Polish patterns split badly. A name before an
+% apostrophe (Snape’a) is a word of its own and follows the entry for the bare name.
+\pghyphenation{polish}{Quir-rell Quir-rel-la Quir-rel-lo-wi Quir-rel-lem Quir-rel-lu
+Ra-ven-claw Ra-ven-cla-wu Ra-ven-cla-wo-wi Ra-ven-cla-wem Ra-ven-cla-wie
+Hog-wart Hog-war-tu Hog-war-to-wi Hog-war-tem Hog-war-cie
+Weas-ley Weas-leya Weas-ley-owi Weas-ley-em Weas-ley-owie Weas-ley-ów Weas-ley-om Weas-ley-ami Weas-ley-ach
+Dum-ble-dore Dum-ble-do-rem Snape Sna-pem Le-strange Mi-ner-va Mi-ner-vy Mi-ner-vie Mi-ner-vę Mi-ner-vą
+Nev-ille Nev-ille-em Flit-wick Flit-wic-ka Flit-wic-ko-wi Flit-wic-kiem Flit-wic-ku
+Moo-dy Green-grass Tra-cey Theo-dore Bones Sprout Hooch Pom-frey Blaise Crabbe Goyle Fudge Um-bridge
+Skee-ter Sea-mus Dean Dea-na Dea-nem Boot Boo-ta Boo-tem Clear-wa-ter Daph-ne Mi-chael Mi-chae-la
+Quid-ditch Quid-dit-cha Quid-dit-chu Hogs-meade
+Ein-stein Ein-stei-na Ein-stei-nem Bayes Bay-esa Bay-esem Cam-bridge Sun-shine Thomas}
 
 % Redefine \textls for XeTeX
 \usepackage{calc}

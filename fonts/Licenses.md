@@ -22,6 +22,23 @@ Free font by Nyek! Pinoy Komek Fonts; see `Florante/Nyek! License.txt`.
 
 Freeware by Sarah McFalls; see `lumos/readme.txt`. The web page listed there is now at: http://www.geocities.ws/carpesaponem/lumos.htm
 
+## Graphe
+
+By Heracles Papatheodorou. No licence text is supplied; the font carries only his copyright notice.
+
+## LumosPL
+
+Lumos with Polish letters added, built by `scripts/make_polish_fonts.py`. The Lumos terms do not forbid changes.
+RingBearer, NarniaBLL and Thundercats forbid changes. Their missing letters are composed at typesetting time (`\hpfallback` in `layout/hp-format.tex`).
+
+## Charm
+
+By Cadson Demak, distributed under the SIL Open Font License 1.1; see `charm/OFL.txt`. Used for letters in the Polish edition.
+
+## Kalam
+
+By Indian Type Foundry, distributed under the SIL Open Font License 1.1; see `kalam/OFL.txt`. Used for McGonagall's board in the Polish edition.
+
 ## Miscelanea
 
 FIXME: This contains the star glyphs for the 3-star divider. The author and license are currently unknown, but the font seems to have been produced specifically for HPMOR.

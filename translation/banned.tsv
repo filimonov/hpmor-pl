@@ -1,0 +1,152 @@
+\b[Zz]astępczy(ni|nię|nią|ń|niom|niami|niach)\s+[Dd]yrektor(a|ki)\b	use: zastępca dyrektora (zastępcy, zastępcę, zastępcą)
+\b([Zz]aklęci(e|a|u|em)\s+)?[Nn]iewykrywaln(ego|ym)\s+powiększeni(a|e|em|u)\b	use: Niewykrywalne zaklęcie zmniejszająco-zwiększające
+\b[Kk]lątw(a|y|ie|ę|ą|o)\s+Imperi(us|usa|o)\b	use: zaklęcie Imperius
+\bSally[-\s+]Anne\b	use: Sally Anna (Sally Anny, Sally Annę)
+\b[Tt](art(a|y|ę|ą|o)?|arcie)\s+z\s+melasą\b	use: tarta melasowa
+\b[Aa]ntyteleportacyjn(y|a|e|ego|emu|ym|ej|ą|i|ych|ymi)\b	use: antydeportacyjny (zaklęcie antydeportacyjne)
+\bzaklęci(e|a|u|em)\s+lewitacji\b	use: Zaklęcie Swobodnego Zwisu (Hover Charm)
+\bGinevr(a|y|ze|ę|ą|o)\b	use: Ginewra
+\bGambol\s*\\?&\s*Japes\b	use: Gambola i Japesa
+\b[Mm]adame\s+Longbottom\b	use: pani Longbottom
+\b[Dd]w(?:ór|oru|orowi|orem|orze)\s+Malfoyów\b	use: Dwór Malfoya / dworu Malfoya
+\bCadmus\w*	use: Kadmus (Kadmusa)
+\b[Jj]asnowidzk(a|i|ę|ą|o|om|ami|ach)?\b	use: jasnowidząca
+\b[Hh]ominem\s+[Rr]evelio\b	use: Homenum revelio
+\bInstytu\w+\s+Czarownic\s+w\s+Salem\b	use: Instytut Czarownic z Salem
+\b[Zz]aklęci(e|a|u|em)\s+Zamrażając(e|ego|emu|ym)\s+Płomieni(e)?\b	use: zaklęcie zmrożenia płomieni
+\b[Śś]liwkow\w+\s+szat\w*	use: fioletowe szaty (HP5)
+\bPerenelle\b	use: Perenella / Perenelli (HP1)
+\b[Mm]adame\s+Bones\b	use: pani Bones (HP5)
+\b[Ss]zyszymor\w+\s+z\s+Bandon\w*	use: zjawa z Bandon (HP2)
+\b[Zz]aklę\w+\s+rozcinając\w+	use: zaklęcie odcinające (HP7)
+\bPercival\w*	use: Persiwal (HP5, HP7)
+\bWulfri[ck]\w*	use: Wulfryk (HP5)
+(?i)\bśmiechbat\w*	use: Chicherbata (Chicherbaty, Chicherbatę, Chicherbatą)
+\bHeroiczn\w+\s+Równouprawnieni\w+	use: Stowarzyszenie Heroicznej Emancypacji Czarownic Ambitnych
+(?i)\bbohaterkowsk\w+	use: heroiniczny (with "heroiczny" before it)
+\bChaoty(?:cy|k|ka|kowi|kiem|ku|ków|kom|kami|kach)\b	use: Chaotyczni, Chaotycznych
+\bSkok\w*\s+Chaosu\b	use: Chaotyczny Skok
+(?i)\bgenerał(?:a|owi|em|owie|ze)?\s+Chaosu\b	use: Generał Chaos, Generała Chaosa, Generałem Chaosem
+(?i)\bgenerał(?:a|owi|em)\s+Chaos\b	use: Generała Chaosa, Generałowi Chaosowi, Generałem Chaosem
+(?i)\bgenerał\w*\s+Słońce\b	use: Generał Słońca
+\bSłoneczn(?:y|i|ych|ym|ymi|ego|emu)\s+[Żż]ołnierz\w*	use: żołnierze Słońca
+(?i)\bpodpowiadacz\w*\s+drużyny\b	use: Drużynowy Podpowiadacz
+(?i)\bpomocnicz\w+\s+specjaln\w+\s+komisj\w+	use: Specjalny Komitet Pomocniczej Ochrony
+(?i)\bpożeracz\w*\s+życia\b	use: życiożerca (życiożercy, życiożerców, życiożercami)
+(?i)\bdementacj\w+	use: zdementorowanie
+(?i)\bdementor(?:sk|ow)\w+\s+otępieni\w+	use: zdementorowanie
+\bNajstarsz\w+\s+Sal\w+	use: Prastara Sala
+\bNajstarożytniejsz\w+\s+Sal\w+	use: Prastara Sala
+(?i)\bideologi\w+\s+czystej\s+krwi\b	use: ideologia czystości krwi
+(?i)\b(?:kompromis\w*|transakcj\w+)\s+(?:objęt\w+\s+)?tabu\b	use: Zakazane kompromisy
+\bRozszerza\w+\s+(?:Otw[oó]r\w*|Warg\w*)	use: Rozciągliwa Gardziel
+\bRozciągliw\w+\s+Warg\w*	use: Rozciągliwa Gardziel
+(?i)\bsuperworecz\w+\s+ze\s+skóry\b	use: Superworeczek ze Wsiąkiewki
+(?i)\bratunkow\w+\s+pakie\w+	use: Ratunkowy Zestaw Uzdrowicielski Plus
+(?i)\bpiwniczn\w+\s+poziom\w*	use: jaskiniowy poziom (kufra)
+(?i)\bpoziom\w*\s+z\s+jaskinią\b	use: jaskiniowy poziom (kufra)
+\bwyciszacz\w*	use: Wyciszacz (capital)
+(?i)\bsamorzutn\w+\s+zdwojeni\w+	use: Samorzutna Duplikacja
+(?i)\bzaklę\w+\s+fałszywej\s+pamięci\b	use: zaklęcie fałszywych wspomnień
+(?i)\burok\w*\s+usypiając\w+	use: zaklęcie usypiające
+(?i)\burok\w*\s+(?:świdra\s+kruszącego|łamiącego\s+świdra|przebijającego\s+świdra)\b	use: Urok Kruszącego Świdra
+(?i)\burok\w*\s+prostego\s+uderzenia\b	use: Urok Prostego Ciosu
+(?i)\btarcz\w+\s+prost(?:a|ą|ej)\b	use: Prosta Tarcza
+(?i)\bochładzając\w+\s+krew\b	use: zaklęcie chłodzące krew
+(?i)\bzaklę\w+\s+rozgrzewając\w+	use: zaklęcie ogrzewające
+(?i)\bklątw\w*\s+tnąc\w+	use: zaklęcie tnące
+(?i)\bzaklę\w+\s+blokując\w+	use: zaklęcie zamykające
+(?i)\bzaklę\w+\s+brzuchomówcy\b	use: zaklęcie brzuchomówstwa
+\bPłynąc\w+\s+Kamie\w+	use: Płynny Kamień
+(?i)\bzapieczętowan\w+\s+(?:zgroz|okropnoś)\w+	use: zapieczętowana groza
+(?i)\bczujnik\w+\s+i\s+sygnał\w+\s+alarmow\w+	use: wyzwalacze i potykacze
+(?i)\beliksir\w*\s+świetlistości\b	use: eliksir blasku
+(?i)\bmuchołówk\w+\s+Wenus\b	use: ognista muchołówka
+\bAbigail\s+Myrt\w+	use: Abigail Marta
+(?i)\bpan(?:a|u|em|ie)?\s+Brąz(?:a|owi|em|ie)?\b	use: pan Brązowy (panie Brązowy)
+(?i)\bpiek(?:ło|ła|łu|łem|le)\s+dla\s+naukowców\b	use: Piekło Naukowców
+\\(?:later)?section\*?\{Następstwa	use: Po wszystkim (section heading)
+chapter\{[^}\n]*\bnastępstwa\b	use: <tytuł>, po wszystkim (chapter title)
+chapter\{Problem\w*\s+z\s+koordynacją\b	use: Problemy koordynacji
+\b[Uu]dawan\w+\s+mądrość\b	use: udawanie mądrego (title: Mędrkowanie)
+\b[Uu]daw?[aj]\w*\s+mędrc\w+	use: udawać mądrego (inflected)
+\{TSPE\}	use: {SEW}
+\{SA\}	use: {SR}
+\bZamknij\s+się\s+i\s+zrób\s+niemożliwe\b	use: Zamknij się i dokonaj niemożliwego
+\bCoś,\s+co\s+warto\s+chronić\b	use: Coś, co trzeba chronić
+\bnutk\w+\s+konsternacji\b	use: nuta niezrozumienia
+\bprzyznanie\s+się\s+do\s+tego\s+niczego\s+nie\s+pogarsza\b	use: przyznanie tego niczego nie pogarsza
+\bKsiążek\s+nigdy\s+nie\s+jest\s+dość\b	use: Książek nigdy nie dość
+\bŻartowałam!	use: Żartuję!
+\bHopsa,\s+hopsa\b	use: Hopsa hopsa bum bum bagno bagno bagno (no commas)
+\b[Ss]zczęście,\s+szczęście,\s+bum\b	use: Hopsa hopsa bum bum bagno bagno bagno
+\bchcesz\s+poznać\s+moje\s+sekrety\b	use: chcesz posiąść moje sekrety
+\bstanie\s+się,\s+co\s+tylko\s+zechcę\b	use: stanie się wszystko, co zechcę
+\bMroczn(?:a|ej|ą)\s+Stron\w+	use: Ciemna Strona (Star Wars); mroczna strona, lower case (Harry)
+\bmoc\w*,\s+której\s+(?:on\s+|Czarny\s+Pan\s+|Voldemort\s+)?nie\s+zna\w*	use: moc, jakiej … nie zna
+\bwadliw\w+\s+świ(?:at\w*|ecie)\b	use: ułomny świat
+\bkunszt\w*\s+racjonalisty\b	use: sztuka racjonalisty
+\b(?:końcowi|końcu|końca)\s+świata\s+i\s+jego\s+magii\b	use: kres świata i jego magii (inflected)
+\bNie\s+pożyczam\s+cię\b	use: Nie użyczam cię
+\btyle\s+żądzy\s+mordu\b	use: wola zabijania
+\bostatni\w*\s+potom\w+	use: ostatnia latorośl
+\bwieczn\w+\s+poświęceni\w+	use: trwała ofiara
+\bpod\s+nurtem\s+czasu\b	use: w nurcie czasu
+\bpopękają\s+nam\s+w\s+rękach\b	use: połamią się nam w rękach
+\bjednym\s+(?:poziomie\s+)?wyższym\s+niż\s+pan\b	use: o jeden poziom wyżej niż pan
+\bboga\s+krwi\b	use: Boga Krwi
+\bświąteczn\w+\s+życzeni(?:em?|u)\b	use: gwiazdkowe życzenie
+\bprzyjaciółk[aęi],\s+dziewczynk[aęi]\b	use: mała przyjaciółka (inflected)
+\b[Nn]ie\s+Harry[’']ego,\s+(?:nie|błagam|proszę)\b	use: Nie Harry
+\brzadk\w+\s+sposobnoś\w+\s+ucieczki\b	use: rzadką szansę ucieczki
+\bzaskakująco\s+udany\s+dzień\b	use: zaskakująco dobry dzień
+\bTyk\b	use: Tik
+\bzakut\w+\s+pały\b	use: zakute łby
+\bReguł\w+\s+numer\s+jeden\b	use: Zasada numer jeden
+\bśmiercionośne\s+od\s+nienawiści\b	use: bardziej śmiercionośne niż nienawiść
+\bbardziej\s+zabójcze\s+niż\s+nienawiść\b	use: bardziej śmiercionośne niż nienawiść
+\bzabić\s+niewinnego,\s+by\s+ocalić\s+siebie\b	use: zabić coś niewinnego, by ocalić siebie
+\bsiedem\s+do\s+kwadratu\b	use: siedem w kwadracie
+\bDziewczynk\w+,\s+Która\s+Ożyła\b	use: Dziewczyna, Która Ożyła (inflected)
+\bpierwsz\w+\s+z\s+rodu\s+Grangerów\b	use: z Grangerów
+\bsubtelnej,\s+a\s+zarazem\s+ścisłej\b	use: subtelnej, a jednocześnie ścisłej
+\bMorderstwo\s+rozrywa\s+duszę\b	use: Morderstwo rozdziera duszę
+\bWywierani\w+\s+wpływu\s+na\s+ludzi:	use: Wywieranie wpływu na ludzi. Teoria i praktyka
+\bOsąd\w*\s+w\s+warunkach\s+niepewności\b	use: Sądy w warunkach niepewności: heurystyki i błędy
+niepewności:\s+heurystyki\s+i\s+błędy\s+poznawcze\b	use: Sądy w warunkach niepewności: heurystyki i błędy
+\b[Kk]rajt\w*	use: krait (błękitny krait, błękitnego kraita)
+\b[Ee]ksperyment\w*\s+więzienn\w+\s+Stanforda\b	use: Stanfordzki eksperyment więzienny
+\b[Tt]abliczk\w+\s+na\s+Pioneerze\b	use: płytka na Pioneerze
+\b[Ee]fekt\w*\s+niedostępności\b	use: reguła niedostępności
+\b[Cc]himer(?:a|y|ę|ą|ze|o|om|ami|ach)?\b	use: gargulec, pl. gargulce (gargoyle)
+chapter\{Shut\s+Up	use: Zamknij się i dokonaj niemożliwego
+\bHannah\b	use: Hanna (Hanny, Hannę)
+\b[Bb]ezczasow\w*	use: pozaczasowy (owner decision)
+\bbliźniacz(?:a|ej|ą|ka|ki|kę|ką|ce)\s+różdżk\w+	use: siostra różdżki (siostrę różdżki Czarnego Pana)
+(?i)\bsiostrzan\w+\s+różdż\w+	use: siostra różdżki
+(?i)\blegiliment(?!cj)\w*	use: mistrz legilimencji, znać legilimencję (inflected)
+(?i)\boklument(?!cj)\w*	use: mistrz oklumencji, znać oklumencję (inflected)
+(?i)\bwieczyst\w+\s+przysi[ęą]\w+	use: Przysięga Wieczysta (Przysięgi Wieczystej, Przysięgę Wieczystą)
+(?i)\bpiw(?:o|a|u|em|ie)\s+kremow\w+	use: kremowe piwo
+\b(?:Wielk|Naczeln)\w+\s+Mag(?:a|owi|iem|u)?\b	use: Główny Mag (Głównego Maga, voc. Główny Magu)
+(?i)\beliksir\w*\s+na\s+czyraki\b	use: napój leczący z czyraków
+(?i)\bzaklę\w+\s+„?(?:\\emph\{)?wskaż\s+mi\b	use: zaklęcie czterech stron świata
+\bKodeks\w*\s+Tajności\b(?!\s+Czarów)	use: Zasady Tajności; International: Międzynarodowy Kodeks Tajności Czarów
+(?i)\bczarnoksiężniczk\w+	use: czarna czarownica
+\b[Ww]ieszcz(?:a|em|owi|owie|e|ów|om|ami|ach|k\w+)?\b	use: jasnowidz, fem. jasnowidząca
+\bMontag(?:owie|ów|om|ami|ach)\b	use: Montague’owie, Montague’ów
+\bXenophilius\w*	use: Ksenofilius
+\b[Tt]roll\w*\s+górsk\w+	use: górski troll (górskiego trolla)
+(?i)\bszalon(?:e|ego|emu|ym)\s+ok(?:o|a|u|iem)\b	use: magiczne oko (nickname: Szalonooki)
+\bAbigail\b(?! Alicorn)	use: Marta (owner decision)
+(?i)\bzauważ\w+,\s+że\s+(?:wciąż\s+)?jest(?:em)?\s+zdezorientowan\w+	use: Zauważam, że czegoś tu nie rozumiem
+(?i)\bnut\w+\s+dezorientacji\b	use: nuta niezrozumienia
+(?i)\bpadnij\s+trupem\b	use: Niech cię szlag trafi
+(?i)\bwiarygodn\w+\s+(?:zaprzecz|wypier|wyprz)\w*	use: możliwość wyparcia się
+(?i)\bciasn\w+\s+dziurk\w+\s+od\s+klucza\b	use: wąska dziurka od klucza Czasu
+\bUdając\s+mądrego\b	use: Mędrkowanie (title)
+(?i)\bszczypt\w+\s+soli\b	use: z przymrużeniem oka (idiom "with a grain of salt")
+(?i)\bnisko\s+wisząc\w+\s+owoc\w*	use: to, co leży na wierzchu (idiom "low-hanging fruit")
+(?i)\bwchodzi\w*\s+w\s+buty\b	use: na czyimś miejscu (idiom "in someone's shoes")
+(?i)\bNotatka\s+dla\s+siebie\b	use: Zapamiętać: (Harry's "Note to self")
+(?i)\bdesygnat\w*	use a word every reader knows

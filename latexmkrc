@@ -32,14 +32,14 @@ $xelatex = "xelatex %O \"\\PassOptionsToPackage{$options}{hp-book}\\input{%S}\""
 my $basedir = curdir();
 if (defined($chapter) || defined($chapterfile)) {
   if (defined($chapter)) {
-    die "Not in `chapters' directory" if !-d catdir('..', $hooks_dir);
+    die "Not in `chapters' directory" if !-e catfile('..', 'latexmkrc');
     $basedir = updir();
     $ENV{TEXINPUTS} = ".$Config{path_sep}$basedir$Config{path_sep}";
     $chapterfile = 'hpmor-chapter-' . sprintf('%03d', $chapter);
   } else {
     $chapter = 1;
   }
-  $xelatex = "xelatex -jobname=$chapterfile %O \"\\RequirePackage[pdf]{layout/hp-book}\\begin{document}\\setcounter{chapter}{" . ($chapter - 1) . "}\\input{$chapterfile}\\end{document}\"";
+  $xelatex = "xelatex -jobname=%B %O \"\\RequirePackage[pdf]{layout/hp-book}\\begin{document}\\setcounter{chapter}{" . ($chapter - 1) . "}\\input{$chapterfile}\\end{document}\"";
 }
 $pdf_mode = 5;
 $postscript_mode = $dvi_mode = 0;

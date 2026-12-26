@@ -1,0 +1,30 @@
+p { margin: 0; text-indent: 1.3em; text-align: justify; line-height: 1.35; }
+h1, h2, h3 { text-align: center; font-weight: normal; line-height: 1.25; page-break-after: avoid; break-after: avoid; }
+h1 { margin: 25% 0 1em; }
+h2 { margin: 2em 0 1.5em; }
+h3 { margin: 1.5em 0 1em; }
+h1 + p, h2 + p, h3 + p, .break + p, .center + p, li > p, td p { text-indent: 0; }
+em, .em, .emph { font-style: italic; }
+em em, .em em, .emph em, .chapterOpeningQuote em { font-style: normal; }
+em em em { font-style: italic; }
+.smallcaps { font-variant: small-caps; }
+.center, .centering, .headlines { text-align: center; margin: 1em 0; }
+.center p, .centering p, .headlines p { text-align: center; text-indent: 0; }
+.headlines p { margin: 0.6em 0; }
+.headline { font-variant: small-caps; }
+.break p { margin: 1.2em 0; text-align: center; text-indent: 0; }
+.chapterOpeningQuote { font-style: italic; margin: 0 0 1.5em; }
+.chapterOpeningQuote p { text-indent: 0; margin-bottom: 0.6em; }
+.writtenNote { font-style: italic; margin: 1em 1.5em; }
+.writtenNote p { text-indent: 0; margin-bottom: 0.6em; }
+.writtenNote em { font-style: normal; }
+.parsel { font-family: sans-serif; font-style: italic; }
+.whiteboard { margin: 1em 0; }
+.whiteboard p { color: #aa0000; text-align: center; text-indent: 0; text-transform: uppercase; text-decoration: underline; }
+.playdialog p { text-indent: -1.5em; margin-left: 1.5em; }
+.line-block { margin: 1em 0 1em 2em; }
+blockquote { margin: 1em 2em; }
+li { margin: 0.4em 0; }
+td { padding: 0 0.4em; vertical-align: top; }
+nav ol { list-style: none; padding-left: 1.2em; }
+nav li { margin: 0.2em 0; }

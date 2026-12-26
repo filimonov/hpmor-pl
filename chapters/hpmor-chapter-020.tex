@@ -1,408 +1,438 @@
-\chapter{Bayes’s Theorem}
+\chapter{Twierdzenie Bayesa}
 
 \begin{chapterOpeningAuthorNote}
 That which can be destroyed by the Rowling should be.
 \end{chapterOpeningAuthorNote}
 
-\lettrine{H}{arry} stared up at the grey ceiling of the small room, from where he lay on the portable yet soft bed that had been placed there. He’d eaten quite a lot of Professor Quirrell’s snacks—intricate confections of chocolate and other substances, dusted with sparkling sprinkles and jewelled with tiny sugar gems, looking highly expensive and proving, in fact, to be quite tasty. Harry hadn’t felt the least bit guilty about it either, \emph{this} he had \emph{earned}.
+\lettrine{H}{arry} leżał w małym pokoju, na składanym, a mimo to miękkim łóżku, które tam wstawiono, i wpatrywał się w szary sufit. Zjadł już sporo przekąsek profesora Quirrella — misternych cudeniek z czekolady i innych substancji, oprószonych iskrzącą się posypką i wysadzanych maleńkimi klejnotami z cukru — które wyglądały na bardzo drogie i, jak się okazało, były też całkiem smaczne. I nie miał z tego powodu najmniejszych wyrzutów sumienia, \emph{na to} sobie \emph{zasłużył}.
 
-He hadn’t tried to sleep. Harry had a feeling that he wouldn’t like what happened when he closed his eyes.
+Nie próbował zasnąć. Miał przeczucie, że nie spodoba mu się to, co się stanie, kiedy zamknie oczy.
 
-He hadn’t tried to read. He wouldn’t have been able to focus.
+Nie próbował czytać. Nie zdołałby się skupić.
 
-Funny how Harry’s brain just seemed to keep on running and running, never shutting down no matter how tired it got. It got stupider but it refused to \emph{switch off}.
+Zabawne, że ten jego mózg najwyraźniej pracował i pracował bez chwili przerwy, choćby był nie wiem jak zmęczony. Głupiał, ale \emph{wyłączyć się} nie chciał za nic.
 
-But there was, there really and truly was a feeling of triumph.
+Ale czuł też triumf, naprawdę i bez żadnych wątpliwości czuł triumf.
 
-Anti-Dark-Lord-Harry programme, +1 point didn’t \emph{begin} to cover it. Harry wondered what the Sorting Hat would say \emph{now}, if he could put it on his head.
+Miał sobie przyznać +1 punkt w programie zwalczania Czarnego Pana Harry’ego? Za coś takiego to było \emph{śmiesznie} mało. Ciekawe, co \emph{teraz} powiedziałaby Tiara Przydziału, gdyby mógł ją włożyć na głowę.
 
-No \emph{wonder} Professor Quirrell had accused Harry of heading down the path of a Dark Lord. Harry had been too slow on the uptake, he should have seen the parallel right away—
+Nic \emph{dziwnego}, że profesor Quirrell zarzucił Harry’emu, że jest na najlepszej drodze, żeby zostać Czarnym Panem. Harry za wolno kojarzył, powinien był od razu dostrzec to podobieństwo…
 
-\emph{Understand that the Dark Lord did not win that day. His goal was to learn martial arts, and yet he left without a single lesson.}
+\emph{Zrozumcie, że Czarny Pan tamtego dnia nie wygrał. Jego celem było nauczyć się sztuk walki, a odszedł bez jednej jedynej lekcji.}
 
-Harry had entered the Potions class with the intent to learn Potions. He’d left without a single lesson.
+Harry przyszedł na eliksiry, a jego celem było nauczyć się eliksirów. Wyszedł bez jednej jedynej lekcji.
 
-And Professor Quirrell had heard, and understood with frightening precision, and reached out and yanked Harry off that path, the path that led to his becoming a copy of You-Know-Who.
+A profesor Quirrell usłyszał o tym, i zrozumiał to przerażająco dokładnie, i wyciągnął rękę, i szarpnięciem ściągnął Harry’ego z tej drogi, z drogi, która zrobiłaby z niego kopię Sam-Wiesz-Kogo.
 
-There was a knock at the door. “Classes are over,” said Professor Quirrell’s quiet voice.
+Rozległo się pukanie do drzwi.
+\dial Już po lekcjach — odezwał się cichy głos profesora Quirrella.
 
-Harry approached the door and found himself suddenly nervous. Then the tension diminished as he heard Professor Quirrell’s footsteps moving away from the door.
+Harry podszedł do drzwi i nagle ogarnął go niepokój. Potem usłyszał, jak kroki profesora Quirrella się oddalają, i napięcie zelżało.
 
-\emph{What on Earth is that about? Is it what’s going to get him fired eventually?}
+\emph{O co w tym, u licha, chodzi? Czy właśnie przez to w końcu go wyrzucą?}
 
-Harry opened the door, and saw that Professor Quirrell was now waiting several body-lengths away.
+Harry otworzył drzwi i zobaczył, że profesor Quirrell czeka teraz dobrych kilka metrów dalej.
 
-\emph{Does Professor Quirrell feel it too?}
+\emph{Czy profesor Quirrell też to czuje?}
 
-They walked across the now-deserted stage to Professor Quirrell’s desk, which Professor Quirrell leaned on; and Harry, as before, stopped short of the dais.
+Przeszli przez opustoszałe już podium do biurka. Profesor Quirrell oparł się o nie, a Harry, tak jak poprzednio, zatrzymał się przed podwyższeniem.
 
-“So,” Professor Quirrell said. There was a friendly sense about him somehow, even though his face still kept its usual seriousness. “What was it you wanted to talk to me about, Mr~Potter?”
+—~A zatem — odezwał się profesor Quirrell. Wydawał się jakoś przyjazny, choć minę miał poważną jak zwykle. — O czym to chciał pan ze mną porozmawiać, panie Potter?
 
-\emph{I have a mysterious dark side.} But Harry couldn’t just blurt it out like that.
+\emph{Mam tajemniczą mroczną stronę.} Ale Harry nie mógł przecież tak po prostu z tym wypalić.
 
-“Professor Quirrell,” Harry said, “am I off the path to becoming a Dark Lord, now?”
+—~Panie profesorze — powiedział Harry — czy przestałem już być na najlepszej drodze, żeby zostać Czarnym Panem?
 
-Professor Quirrell looked at Harry. “Mr~Potter,” he said solemnly, with only a slight grin, “a word of advice. There is such a thing as a performance which is too perfect. Real people who have just been beaten and humiliated for fifteen minutes do not stand up and graciously forgive their enemies. It is the sort of thing you do when you’re trying to \emph{convince} everyone you’re not Dark, not—”
+Profesor Quirrell spojrzał na Harry’ego.
+\dial Panie Potter — rzekł uroczyście, uśmiechając się tylko leciutko — jedna rada. Bywają przedstawienia zbyt doskonałe. Prawdziwi ludzie, których dopiero co przez piętnaście minut bito i upokarzano, nie wstają i nie przebaczają wspaniałomyślnie swoim wrogom. Tak się postępuje, kiedy próbuje się wszystkich \emph{przekonać}, że nie jest się czarnoksiężnikiem, a nie…
 
-“\emph{I can’t believe this! You can’t have every possible observation confirm your theory!}”
+—~\emph{No nie wierzę! Przecież nie może być tak, że każda możliwa obserwacja potwierdza pańską teorię!}
 
-“And that was a \emph{trifle} too much indignation.”
+—~A to już było \emph{odrobinę} za dużo oburzenia.
 
-“\emph{What on Earth do I have to do to convince you?}”
+—~\emph{To co ja mam, u licha, zrobić, żeby pana przekonać?}
 
-“To convince me that you harbour no ambitions of becoming a Dark Lord?” said Professor Quirrell, now looking outright amused. “I suppose you could just raise your right hand.”
+—~Żeby mnie przekonać, że nie ma pan ambicji, żeby zostać Czarnym Panem? — spytał profesor Quirrell, teraz już otwarcie rozbawiony. — Przypuszczam, że mógłby pan po prostu podnieść prawą rękę.
 
-“What?” Harry said blankly. “But I can raise my right hand whether or not I—” Harry stopped, feeling rather stupid.
+—~Co? — spytał tępo Harry. — Ale przecież mogę podnieść prawą rękę bez względu na to, czy… — Urwał, bo zrobiło mu się dość głupio.
 
-“Indeed,” said Professor Quirrell. “You can just as easily do it either way. There is nothing you can do to convince me because I would know that was exactly what you were trying to do. And if we are to be even more precise, then while I suppose it is barely possible that perfectly good people exist even though I have never met one, it is nonetheless \emph{improbable} that someone would be beaten for fifteen minutes and then stand up and feel a great surge of kindly forgiveness for his attackers. On the other hand it is \emph{less} improbable that a young child would imagine this as the \emph{role to play} in order to convince his teacher and classmates that he is not the next Dark Lord. The import of an act lies not in what that act \emph{resembles on the surface}, Mr~Potter, but in the states of mind which make that act more or less probable.”
+—~Otóż to — powiedział profesor Quirrell. — W obu wypadkach zrobi to pan równie łatwo. Niczym mnie pan nie przekona, bo będę wiedział, że właśnie do tego pan zmierza. A jeśli mamy być jeszcze ściślejsi: ludzie na wskroś dobrzy od biedy może i istnieją, choć ja nigdy żadnego nie spotkałem, jest jednak \emph{nieprawdopodobne}, żeby ktoś, kogo bito przez piętnaście minut, wstał i poczuł, jak wzbiera w nim wielka fala łaskawego przebaczenia dla napastników. Natomiast \emph{mniej} nieprawdopodobne jest to, że małe dziecko właśnie tak wyobrazi sobie \emph{rolę, którą trzeba odegrać}, żeby przekonać nauczyciela i kolegów, że nie jest następnym Czarnym Panem. Znaczenie czynu nie zależy od tego, do czego ten czyn jest \emph{z pozoru podobny}, panie Potter, lecz od tego, jakie stany umysłu czynią go bardziej lub mniej prawdopodobnym.
 
-Harry blinked. He’d just had the dichotomy between the representativeness heuristic and the Bayesian definition of evidence explained to him by a wizard.
+Harry zamrugał. Różnicę między heurystyką reprezentatywności a bayesowską definicją dowodu wyłożył mu właśnie czarodziej.
 
-“But then again,” said Professor Quirrell, “anyone can want to impress their friends. That need not be Dark. So without it being any kind of admission, Mr~Potter, tell me honestly. What thought was in your mind at the moment when you forbade any vengeance? Was that thought a true impulse to forgiveness? Or was it an awareness of how your classmates would see the act?”
+—~Z drugiej jednak strony — ciągnął profesor Quirrell — każdy może chcieć zaimponować przyjaciołom. Nie trzeba do tego być czarnoksiężnikiem. Niech mi pan więc szczerze powie, panie Potter, do niczego się przy tym nie przyznając: co miał pan w głowie w chwili, gdy zabronił pan wszelkiej zemsty? Czy był to prawdziwy odruch przebaczenia? Czy też świadomość, jak pańscy koledzy odbiorą ten czyn?
 
-\emph{Sometimes we make our own phœnix song.}
+\emph{Czasem sami tworzymy swoją pieśń feniksa.}
 
-But Harry didn’t say it out loud. It was clear that Professor Quirrell wouldn’t believe him, and would probably respect him less for trying to utter such a transparent lie.
+Harry nie powiedział jednak tego na głos. Było jasne, że profesor Quirrell mu nie uwierzy, a za tak przejrzyste kłamstwo pewnie jeszcze straci do niego trochę szacunku.
 
-After a few moments of silence, Professor Quirrell smiled with satisfaction. “Believe it or not, Mr~Potter,” said the professor, “you need not fear me for having discovered your secret. I am \emph{not} going to tell you to give up on becoming the next Dark Lord. If I could turn back the hands of time and somehow remove that ambition from the mind of my child self, the self of this present time would not benefit from the alteration. For as long as I thought that was my goal, it drove me to study and learn and refine myself and become stronger. We become what we are meant to be by following our desires wherever they lead. That is the insight of Salazar. Ask me to show you to the library section which holds those same books I read as a thirteen-year-old, and I will happily lead the way.”
+Po kilku chwilach milczenia profesor Quirrell uśmiechnął się z zadowoleniem.
+\dial Może mi pan wierzyć albo nie, panie Potter — powiedział profesor — ale choć odkryłem pański sekret, nie musi się pan mnie obawiać. \emph{Nie} zamierzam panu mówić, żeby wyrzekł się pan myśli o zostaniu następnym Czarnym Panem. Gdybym mógł cofnąć czas i jakimś sposobem usunąć tę ambicję z umysłu dziecka, którym byłem, to człowiek, którym jestem dzisiaj, nic by na tej zmianie nie zyskał. Dopóki bowiem sądziłem, że taki jest mój cel, gnał mnie do studiów, do nauki i do pracy nad sobą, a ja rosłem w siłę. Stajemy się tym, kim mieliśmy być, idąc za swoimi pragnieniami, dokądkolwiek nas zaprowadzą. To właśnie pojął Salazar. Niech pan tylko poprosi, żebym pokazał panu dział biblioteki, w którym stoją te same książki, które czytałem w wieku trzynastu lat, a z radością pana zaprowadzę.
 
-“For the love of crap,” Harry said, and sat down on the hard marble floor, and then lay back on the floor, staring up at the distant arches of the ceiling. It was as close as he could come to collapsing in despair without hurting himself.
+—~Do jasnej ciasnej — powiedział Harry i usiadł na twardej marmurowej posadzce, a potem położył się na niej i zapatrzył w odległe łuki sklepienia. Bardziej nie dało się paść z rozpaczy, nie robiąc sobie przy tym krzywdy.
 
-“Still too much indignation,” observed Professor Quirrell. Harry wasn’t looking but he could hear the suppressed laughter in the voice.
+—~Nadal za dużo oburzenia — zauważył profesor Quirrell. Harry nie patrzył, ale słyszał w jego głosie tłumiony śmiech.
 
-Then Harry realized.
+I wtedy Harry’ego olśniło.
 
-“Actually, I think I know what’s confusing you here,” Harry said. “That was what I wanted to talk to you about, in fact. Professor Quirrell, I think that what you’re seeing is my mysterious dark side.”
+—~Wie pan, chyba rozumiem, co pana tu zbija z tropu — powiedział Harry. — Właściwie to o tym chciałem z panem porozmawiać. Panie profesorze, myślę, że to, co pan widzi, to moja tajemnicza mroczna strona.
 
-There was a pause.
+Zapadła cisza.
 
-“Your…dark side…”
+—~Pańska… mroczna strona…
 
-Harry sat up. Professor Quirrell was regarding him with one of the strangest expressions Harry had seen on anyone’s face, let alone anyone as dignified as Professor Quirrell.
+Harry usiadł. Profesor Quirrell przyglądał mu się z jedną z najdziwniejszych min, jakie Harry widział u kogokolwiek, a cóż dopiero u kogoś tak dostojnego jak profesor Quirrell.
 
-“It happens when I get angry,” Harry explained. “My blood runs cold, everything gets cold, everything seems perfectly clear…In retrospect it’s been with me for a while—in my first year of Muggle school, someone tried to take away my ball during recess and I held it behind my back and kicked him in the solar plexus which I’d read was a weak point, and the other kids didn’t bother me after that. And I bit a maths teacher when she wouldn’t accept my dominance. But it’s only just recently that I’ve been under enough stress to notice that it’s an actual, you know, mysterious dark side, and not just an anger management problem like the school psychologist said. And I don’t have any super magical powers when it happens, that was one of the first things I checked.”
+—~To się dzieje, kiedy wpadam w złość — wyjaśnił Harry. — Krew mi stygnie, wszystko robi się zimne, wszystko wydaje się doskonale jasne… Kiedy teraz o tym myślę, mam to już od jakiegoś czasu — w pierwszej klasie mugolskiej szkoły ktoś próbował mi na przerwie zabrać piłkę, a ja schowałem ją za plecami i kopnąłem go w splot słoneczny, bo czytałem, że to czuły punkt, i potem inne dzieci dały mi spokój. I ugryzłem nauczycielkę matematyki, kiedy nie chciała uznać mojej dominacji. Ale dopiero ostatnio, przy tylu stresach, zauważyłem, że to najprawdziwsza, wie pan, tajemnicza mroczna strona, a nie tylko problem z panowaniem nad gniewem, jak mówił szkolny psycholog. I nie mam wtedy żadnych supermagicznych mocy, to była jedna z pierwszych rzeczy, które sprawdziłem.
 
-Professor Quirrell rubbed his nose. “Let me think about this,” he said.
+Profesor Quirrell potarł nos.
+\dial Niech się nad tym zastanowię — powiedział.
 
-Harry waited in silence for a full minute. He used that time to stand up, which was more difficult than he had expected.
+Harry czekał w milczeniu przez pełną minutę. Wykorzystał ten czas, żeby wstać, co okazało się trudniejsze, niż przypuszczał.
 
-“Well,” Professor Quirrell said after a while. “I suppose there \emph{was} something you could say that would convince me.”
+—~Cóż — odezwał się wreszcie profesor Quirrell. — Przypuszczam, że jednak \emph{było} coś, co mógł pan powiedzieć, żeby mnie przekonać.
 
-“I \emph{have} already guessed that my dark side is really just another part of me and that the answer isn’t to never become angry but to learn to stay in control by accepting it, I’m not dumb or anything and I’ve seen this story enough times to know where it’s going, but it’s hard and you seem like the person to help me.”
+—~\emph{Już} się domyśliłem, że moja mroczna strona to tak naprawdę po prostu jeszcze jedna część mnie i że nie chodzi o to, żeby nigdy się nie złościć, tylko żeby ją zaakceptować i dzięki temu nauczyć się nad sobą panować, nie jestem przecież głupi i tyle razy widziałem już tę historię, że wiem, co będzie dalej, ale to trudne, a pan wygląda na kogoś, kto mógłby mi pomóc.
 
-“Well…yes…very perspicacious of you, Mr~Potter, I must say…that side of you is, as you seem to have already surmised, your intent to kill, which as you say is a part of you…”
+—~Cóż… tak… bardzo to przenikliwe z pana strony, panie Potter, muszę przyznać… ta strona to, jak pan już chyba odgadł, pańska wola zabijania, która, jak pan mówi, jest częścią pana…
 
-“And needs to be trained,” Harry said, completing the pattern.
+—~I trzeba ją wyćwiczyć — dokończył Harry, jak każe schemat.
 
-“And needs to be trained, yes.” That strange expression was still on Professor Quirrell’s face. “Mr~Potter, if you truly do not wish to be the next Dark Lord, then what was the ambition which the Sorting Hat tried to convince you to abandon, the ambition for which you were Sorted into Slytherin?”
+—~I trzeba ją wyćwiczyć, owszem. — Profesor Quirrell wciąż miał tę dziwną minę. — Panie Potter, jeśli naprawdę nie pragnie pan zostać następnym Czarnym Panem, to jaką ambicję próbowała panu wyperswadować Tiara Przydziału? Ambicję, przez którą trafił pan do Slytherinu?
 
-“I was Sorted into \emph{Ravenclaw!}”
+—~Trafiłem do \emph{Ravenclawu!}
 
-“Mr~Potter,” said Professor Quirrell, now with a much more usual-looking dry smile, “I know you are accustomed to everyone around you being a fool, but please do not mistake me for one of them. The likelihood that the Sorting Hat would play its first prank in eight hundred years while it was upon your head is so small as to not be worth considering. I suppose it is barely possible that you snapped your fingers and invented some simple and clever way to defeat the anti-tampering spells upon the Hat, though I myself can think of no such method. But by far the most probable explanation is that Dumbledore decided he was not happy with the Hat’s choice for the Boy-Who-Lived. This is evident to anyone with the tiniest smidgen of common sense, so your secret is safe at Hogwarts.”
+—~Panie Potter — powiedział profesor Quirrell, teraz już z oschłym uśmiechem, znacznie bardziej podobnym do zwykłego — wiem, że przywykł pan do tego, że wszyscy wokół są głupcami, ale proszę nie brać mnie za jednego z nich. Prawdopodobieństwo, że Tiara Przydziału spłatała pierwszego figla od ośmiuset lat akurat wtedy, gdy siedziała na pańskiej głowie, jest tak małe, że nie warto go rozważać. Od biedy mogę dopuścić, że pstryknął pan palcami i wymyślił jakiś prosty i sprytny sposób na obejście zaklęć, które nie pozwalają majstrować przy Tiarze, choć sam żadnej takiej metody nie potrafię sobie wyobrazić. Zdecydowanie najbardziej prawdopodobnym wyjaśnieniem jest jednak to, że Dumbledore’owi nie spodobał się dom, który Tiara wybrała dla Chłopca, Który Przeżył. Jest to oczywiste dla każdego, kto ma choć krztynę zdrowego rozsądku, więc w Hogwarcie pański sekret jest bezpieczny.
 
-Harry opened his mouth, then closed it again with a feeling of complete helplessness. Professor Quirrell was wrong, but wrong in such a convincing way that Harry was starting to think that it simply \emph{was} the rational judgement given the evidence available to Professor Quirrell. There were times, never \emph{predictable} times but still sometimes, when you would get improbable evidence and the best knowable guess would be wrong. If you had a medical test that was only wrong one time in a thousand, sometimes it would still be wrong anyway.
+Harry otworzył usta, po czym zamknął je, całkowicie bezradny. Profesor Quirrell mylił się, ale mylił się tak przekonująco, że Harry zaczynał podejrzewać, iż przy danych, jakimi profesor dysponował, to po prostu \emph{był} racjonalny osąd. Czasem — nigdy nie da się \emph{przewidzieć} kiedy, ale jednak czasem — trafiają się nieprawdopodobne dane i najlepsze możliwe przypuszczenie okazuje się błędne. Test medyczny, który myli się tylko raz na tysiąc, czasem i tak się myli.
 
-“Can I ask you never to repeat what I’m about to say?” said Harry.
+—~Czy mogę pana prosić, żeby nigdy pan nie powtórzył tego, co zaraz powiem? — spytał Harry.
 
-“Absolutely,” said Professor Quirrell. “Consider me asked.”
+—~Ależ oczywiście — odparł profesor Quirrell. — Może pan uznać, że pan poprosił.
 
-Harry wasn’t a fool either. “Can I consider you to have said yes?”
+Harry też nie był głupcem.
+\dial A czy mogę uznać, że się pan zgodził?
 
-“Very good, Mr~Potter. You may indeed so consider.”
+—~Bardzo dobrze, panie Potter. Owszem, może pan tak uznać.
 
-“\emph{Professor Quirrell—}”
+—~\emph{Panie profesorze…}
 
-“I won’t repeat what you’re about to say,” Professor Quirrell said, smiling.
+—~Nie powtórzę tego, co pan zaraz powie — rzekł z uśmiechem profesor Quirrell.
 
-They both laughed, then Harry turned serious again. “The Sorting Hat did seem to think I was going to end up as a Dark Lord unless I went to Hufflepuff,” Harry said. “But I don’t \emph{want} to be one.”
+Obaj się roześmiali, po czym Harry znów spoważniał.
+\dial Tiara Przydziału rzeczywiście chyba uważała, że skończę jako Czarny Pan, jeśli nie trafię do Hufflepuffu — powiedział Harry. — Ale ja nie \emph{chcę} nim być.
 
-“Mr~Potter…” said Professor Quirrell. “Don’t take this the wrong way. I promise you will not be graded on the answer. I only want to know your own, honest reply. Why not?”
+—~Panie Potter… — powiedział profesor Quirrell. — Proszę mnie źle nie zrozumieć. Obiecuję, że nie wystawię za to stopnia. Chcę tylko poznać pańską własną, szczerą odpowiedź. Dlaczego nie?
 
-Harry had that \emph{helpless} feeling again. \emph{Thou shalt not become a Dark Lord} was such an obvious theorem in his moral system that it was hard to describe the actual proof steps. “Um, people would get hurt?”
+Harry’ego znów ogarnęła ta sama \emph{bezradność}. \emph{Nie będziesz Czarnym Panem} było w jego systemie moralnym twierdzeniem tak oczywistym, że trudno było rozpisać dowód na poszczególne kroki.
+\dial Eee… bo ludziom stałaby się krzywda?
 
-“Surely you’ve wanted to hurt people,” said Professor Quirrell. “You wanted to hurt those bullies today. Being a Dark Lord means that people you \emph{want} to hurt get hurt.”
+—~Z pewnością miewał pan ochotę kogoś skrzywdzić — powiedział profesor Quirrell. — Dziś chciał pan skrzywdzić tych łobuzów. Kiedy jest się Czarnym Panem, krzywda dzieje się tym, których \emph{chce} się skrzywdzić.
 
-Harry floundered for words and then decided to simply go with the obvious. “First of all, just because I want to hurt someone doesn’t mean it’s right—”
+Harry rozpaczliwie szukał słów, aż wreszcie postanowił powiedzieć po prostu to, co oczywiste.
+\dial Po pierwsze, z tego, że chcę kogoś skrzywdzić, jeszcze nie wynika, że to słuszne…
 
-“What makes something right, if not your wanting it?”
+—~A cóż czyni coś słusznym, jeśli nie to, że pan tego chce?
 
-“Ah,” Harry said, “preference utilitarianism.”
+—~Aha — powiedział Harry. — Utylitaryzm preferencji.
 
-“Pardon me?” said Professor Quirrell.
+—~Słucham? — powiedział profesor Quirrell.
 
-“It’s the ethical theory that the good is what satisfies the preferences of the most people—”
+—~To taka teoria etyczna, według której dobre jest to, co zaspokaja preferencje jak największej liczby ludzi…
 
-“No,” Professor Quirrell said. His fingers rubbed the bridge of his nose. “I don’t think that’s quite what I was trying to say. Mr~Potter, in the end people all do what they want to do. Sometimes people give names like ‘right’ to things they want to do, but how could we possibly act on anything \emph{but} our own desires?”
+—~Nie — powiedział profesor Quirrell. Potarł palcami nasadę nosa. — Chyba niezupełnie o to mi chodziło. Panie Potter, koniec końców wszyscy ludzie robią to, co chcą robić. Czasem temu, co chcą robić, nadają nazwy w rodzaju „słuszne”, ale czymże moglibyśmy się kierować, \emph{jeśli nie} własnymi pragnieniami?
 
-“Well, obviously,” Harry said. “I couldn’t \emph{act} on moral considerations if they lacked the power to move me. But that doesn’t mean my wanting to hurt those Slytherins has the power to move me \emph{more} than moral considerations!”
+—~No, oczywiście — powiedział Harry. — Nie mógłbym się \emph{kierować} racjami moralnymi, gdyby nie miały nade mną żadnej władzy. Ale to nie znaczy, że ochota, żeby skrzywdzić tych Ślizgonów, ma nade mną \emph{większą} władzę niż racje moralne!
 
-Professor Quirrell blinked.
+Profesor Quirrell zamrugał.
 
-“Not to mention,” Harry said, “being a Dark Lord would mean that a lot of innocent bystanders got hurt too!”
+—~Nie mówiąc już o tym — dodał Harry — że gdybym był Czarnym Panem, to ucierpiałoby też mnóstwo postronnych, Bogu ducha winnych ludzi!
 
-“Why does that matter to you?” Professor Quirrell said. “What have they done for you?”
+—~A dlaczego to pana obchodzi? — spytał profesor Quirrell. — Cóż oni dla pana zrobili?
 
-Harry laughed. “Oh, now \emph{that} was around as subtle as \emph{Atlas Shrugged.}”
+Harry się roześmiał.
+\dial O, \emph{to} było mniej więcej tak subtelne jak \emph{Atlas zbuntowany}.
 
-“Pardon me?” Professor Quirrell said again.
+—~Słucham? — powtórzył profesor Quirrell.
 
-“It’s a book that my parents wouldn’t let me read because they thought it would corrupt me, so of course I read it anyway and I was offended they thought I would fall for any traps that obvious. Blah blah blah, appeal to my sense of superiority, other people are trying to keep me down, blah blah blah.”
+—~To taka książka, której rodzice nie pozwalali mi czytać, bo myśleli, że mnie zepsuje, więc oczywiście i tak ją przeczytałem i obraziłem się, że mieli mnie za kogoś, kto wpadnie w tak oczywiste pułapki. Bla, bla, bla, granie na moim poczuciu wyższości, inni próbują mnie tłamsić, bla, bla, bla.
 
-“So you’re saying I need to make my traps less obvious?” said Professor Quirrell. He tapped a finger on his cheek, looking thoughtful. “I can work on that.”
+—~Twierdzi pan więc, że powinienem zastawiać mniej oczywiste pułapki? — Profesor Quirrell z namysłem postukał się palcem w policzek. — Mogę nad tym popracować.
 
-They both laughed.
+Obaj się roześmiali.
 
-“But to stay with the current question,” said Professor Quirrell, “what \emph{have} all these other people done for you?”
+—~Wróćmy jednak do naszego pytania — powiedział profesor Quirrell. — Cóż wszyscy ci inni ludzie dla pana \emph{zrobili}?
 
-“Other people have done \emph{huge} amounts for me!” Harry said. “My parents took me in when my parents died because they were \emph{good people}, and to become a Dark Lord is to betray that!”
+—~Inni ludzie zrobili dla mnie \emph{ogromnie} dużo! — powiedział Harry. — Kiedy zginęli moi rodzice, przygarnęli mnie moi rodzice, bo są \emph{dobrymi ludźmi}, i gdybym został Czarnym Panem, właśnie to bym zdradził!
 
-Professor Quirrell was silent for a time.
+Profesor Quirrell przez dłuższą chwilę milczał.
 
-“I confess,” said Professor Quirrell quietly, “when I was your age, that thought could not ever have come to me.”
+—~Przyznaję — odezwał się cicho profesor Quirrell — że kiedy byłem w pańskim wieku, taka myśl nie mogłaby mi nawet przyjść do głowy.
 
-“I’m sorry,” Harry said.
+—~Przykro mi — powiedział Harry.
 
-“Don’t be,” said Professor Quirrell. “It was long ago, and I resolved my parental issues to my own satisfaction. So you are held back by the thought of your parents’ disapproval? Does that mean that if they died in an accident, there would be nothing left to stop you from—”
+—~Niepotrzebnie — odparł profesor Quirrell. — To było dawno temu, a swoje sprawy z rodzicami załatwiłem ku własnemu zadowoleniu. Zatem powstrzymuje pana myśl, że rodzice by tego nie pochwalali? Czy to znaczy, że gdyby zginęli w wypadku, nic by już pana nie powstrzymało przed…
 
-“No,” Harry said. “Just no. It is their \emph{impulse to kindness} which sheltered me. That impulse is not only in my parents. And that impulse is what would be betrayed.”
+—~Nie — powiedział Harry. — Po prostu nie. Przygarnęli mnie w \emph{odruchu dobroci}. Taki odruch mają w sobie nie tylko moi rodzice. I właśnie ten odruch bym zdradził.
 
-“In any case, Mr~Potter, you have not answered my original question,” said Professor Quirrell finally. “What \emph{is} your ambition?”
+—~W każdym razie, panie Potter, wciąż nie odpowiedział pan na moje wcześniejsze pytanie — powiedział wreszcie profesor Quirrell. — Jaka \emph{jest} pańska ambicja?
 
-“Oh,” said Harry. “Um…” He organized his thoughts. “To understand everything important there is to know about the universe, apply that knowledge to become omnipotent, and use that power to rewrite reality because I have some objections to the way it works now.”
+—~Aha — powiedział Harry. — Eee… — Zebrał myśli. — Zrozumieć we wszechświecie wszystko, co ważne, wykorzystać tę wiedzę, żeby stać się wszechmocnym, i użyć tej mocy, żeby napisać rzeczywistość od nowa, bo mam pewne zastrzeżenia do tego, jak teraz działa.
 
-There was a slight pause.
+Zapadło krótkie milczenie.
 
-“Forgive me if this is a stupid question, Mr~Potter,” said Professor Quirrell, “but are you \emph{sure} you did not just confess to wanting to be a Dark Lord?”
+—~Proszę wybaczyć, jeśli to głupie pytanie, panie Potter — powiedział profesor Quirrell — ale czy jest pan \emph{pewien}, że nie wyznał mi pan właśnie, iż chce zostać Czarnym Panem?
 
-“That’s only if you use your power for evil,” explained Harry. “If you use the power for good, you’re a Light Lord.”
+—~To tylko wtedy, kiedy się używa mocy w złych celach — wyjaśnił Harry. — Jak się jej używa w dobrych, to się jest Jasnym Panem.
 
-“I see,” Professor Quirrell said. He tapped his other cheek with a finger. “I suppose I can work with that. But Mr~Potter, while the scope of your ambition is worthy of Salazar himself, how exactly do you propose to go about it? Is step one to become a great fighting wizard, or Head Unspeakable, or Minister of Magic, or—”
+—~Rozumiem — powiedział profesor Quirrell. Postukał się palcem w drugi policzek. — Przypuszczam, że z czymś takim mogę popracować. Ale, panie Potter, choć rozmach pańskiej ambicji godzien jest samego Salazara, to jak właściwie zamierza się pan do tego zabrać? Czy na początek zostanie pan wielkim czarodziejem wojownikiem, szefem niewymownych, ministrem magii czy też…
 
-“Step one is to become a scientist.”
+—~Na początek zostanę naukowcem.
 
-Professor Quirrell was looking at Harry as if he’d just turned into a cat.
+Profesor Quirrell patrzył na Harry’ego, jakby ten właśnie zamienił się w kota.
 
-“A scientist,” Professor Quirrell said after a while.
+—~Naukowcem — powiedział po chwili profesor Quirrell.
 
-Harry nodded.
+Harry pokiwał głową.
 
-“A \emph{scientist}?” repeated Professor Quirrell.
+—~\emph{Naukowcem}? — powtórzył profesor Quirrell.
 
-“Yes,” Harry said. “I shall achieve my objectives through the power…of \emph{Science!}”
+—~Tak — powiedział Harry. — Osiągnę swoje cele dzięki potędze… \emph{Nauki!}
 
-“A \emph{scientist}!” said Professor Quirrell. There was genuine indignation on his face, and his voice had grown stronger and sharper. “You could be the best of all my students! The greatest fighting wizard to come out of Hogwarts in five decades! I cannot picture you wasting your days in a white lab coat doing pointless things to rats!”
+—~\emph{Naukowcem!} — zawołał profesor Quirrell, szczerze oburzony, głośniej i ostrzej niż dotąd. — Mógłby pan być najlepszym ze wszystkich moich uczniów! Największym czarodziejem wojownikiem, jaki wyszedł z Hogwartu od pięćdziesięciu lat! Nie potrafię sobie wyobrazić, jak marnuje pan życie w białym fartuchu laboratoryjnym, wyprawiając ze szczurami jakieś bezsensowne rzeczy!
 
-“Hey!” said Harry. “There’s more to science than that! Not that there’s anything \emph{wrong} with experimenting on rats, of course. But science \emph{is} how you go about understanding and controlling the universe—”
+—~Ej! — zaprotestował Harry. — Nauka to coś więcej! Nie żeby w eksperymentach na szczurach było coś \emph{złego}, oczywiście. Ale to właśnie nauka \emph{jest} sposobem, żeby zrozumieć wszechświat i nad nim zapanować…
 
-“Fool,” said Professor Quirrell, in a voice of quiet, bitter intensity. “You’re a fool, Harry Potter.” He passed a hand over his face, and when that hand had passed, his face was calmer. “Or more likely you have not yet found your true ambition. May I strongly recommend that you try to become a Dark Lord instead? I will do anything I can to help as a matter of public service.”
+—~Głupiec — powiedział profesor Quirrell cicho, z zajadłą goryczą. — Jest pan głupcem, Harry Potterze. — Przetarł twarz dłonią, a kiedy opuścił rękę, wyglądał już spokojniej. — Albo, co bardziej prawdopodobne, nie odnalazł pan jeszcze swojej prawdziwej ambicji. Czy wolno mi gorąco pana zachęcić, żeby spróbował pan jednak zostać Czarnym Panem? Zrobię wszystko, co w mojej mocy, żeby panu pomóc, w trosce o dobro publiczne.
 
-“You don’t like science,” Harry said slowly. “Why not?”
+—~Pan nie lubi nauki — powiedział powoli Harry. — Dlaczego?
 
-“Those fool Muggles will kill us all some day!” Professor Quirrell’s voice had grown louder. “They will end it! End all of it!”
+—~Ci durni mugole kiedyś nas wszystkich pozabijają! — Profesor Quirrell mówił coraz głośniej. — Położą temu kres! Kres wszystkiemu!
 
-Harry was feeling a bit lost here. “What are we talking about here, nuclear weapons?”
+Harry trochę się pogubił.
+\dial O czym my właściwie mówimy, o broni jądrowej?
 
-“\emph{Yes}, nuclear weapons!” Professor Quirrell was almost shouting now. “Even He-Who-Must-Not-Be-Named never used those, perhaps because he didn’t want to rule over a heap of ash! They never should have been made! And it will only get worse with time!” Professor Quirrell was standing up straight instead of leaning on his desk. “There are gates you do not open, there are seals you do not breach! The fools who can’t resist meddling are killed by the lesser perils early on, and the survivors all know that there are secrets you \emph{do not share} with anyone who lacks the intelligence and the discipline to discover them for themselves! Every powerful wizard knows that! Even the most terrible Dark Wizards know that! And those idiot Muggles can’t seem to figure it out! The eager little fools who discovered the secret of nuclear weapons didn’t keep it to themselves, they told their \emph{fool} politicians and now \emph{we} must live under the constant threat of annihilation!”
+—~\emph{Tak}, o broni jądrowej! — Profesor Quirrell już prawie krzyczał. — Nawet Ten, Którego Imienia Nie Wolno Wymawiać, nigdy jej nie użył, być może dlatego, że nie chciał panować nad kupą popiołu! Nigdy nie powinna była powstać! A z czasem będzie tylko gorzej! — Profesor Quirrell już nie opierał się o biurko, stał wyprostowany. — Są bramy, których się nie otwiera, są pieczęcie, których się nie łamie! Głupcy, którzy muszą wszędzie wtykać nos, szybko giną od pomniejszych niebezpieczeństw, a kto przetrwa, ten wie, że są tajemnice, których \emph{się nie zdradza} nikomu, kto nie ma dość inteligencji i dyscypliny, by odkryć je samemu! Wie to każdy potężny czarodziej! Wiedzą to nawet najstraszniejsi czarnoksiężnicy! A ci mugolscy idioci jakoś nie mogą tego pojąć! Gorliwi mali głupcy, którzy odkryli tajemnicę broni jądrowej, nie zachowali jej dla siebie, opowiedzieli o niej swoim \emph{durnym} politykom i teraz \emph{my} musimy żyć pod ciągłą groźbą zagłady!
 
-This was a rather different way of looking at things than Harry had grown up with. It had never occurred to him that nuclear physicists should have formed a conspiracy of silence to keep the secret of nuclear weapons from anyone not smart enough to be a nuclear physicist. The thought was intriguing, if nothing else. Would they have had secret passwords? Would they have had masks?
+W domu Harry’ego patrzyło się na te sprawy trochę inaczej. Nigdy nie przyszło mu do głowy, że fizycy jądrowi powinni byli zawiązać spisek milczenia, żeby strzec tajemnicy broni jądrowej przed każdym, kto nie jest dość bystry, żeby zostać fizykiem jądrowym. Pomysł był w każdym razie intrygujący. Czy mieliby tajne hasła? Czy nosiliby maski?
 
-(Actually, for all Harry knew, there \emph{were} all sorts of incredibly destructive secrets which physicists kept to themselves, and the secret of nuclear weapons was the only one that had escaped into the wild. The world would look the same to him either way.)
+(Zresztą kto wie, może fizycy \emph{mieli} całe mnóstwo potwornie niszczycielskich tajemnic, które zachowywali dla siebie, a na wolność wymknęła im się tylko ta jedna, o broni jądrowej. Tak czy owak świat wyglądałby dla Harry’ego tak samo).
 
-“I’ll have to think about that,” Harry said to Professor Quirrell. “It’s a new idea to me. And one of the \emph{hidden} secrets of science, passed down from a few rare teachers to their grad students, is how to avoid flushing new ideas down the toilet the instant you hear one you don’t like.”
+—~Będę musiał to przemyśleć — powiedział Harry do profesora Quirrella. — To dla mnie nowa myśl. A jedna z \emph{ukrytych} tajemnic nauki, którą nieliczni wyjątkowi nauczyciele przekazują swoim doktorantom, brzmi: jeśli nowa myśl ci się nie podoba, nie spuszczaj jej od razu w klozecie.
 
-Professor Quirrell blinked again.
+Profesor Quirrell znów zamrugał.
 
-“Is there any sort of science you \emph{do} approve of?” said Harry. “Medicine, maybe?”
+—~A czy jest jakaś dziedzina nauki, którą pan \emph{pochwala}? — spytał Harry. — Może medycyna?
 
-“Space travel,” said Professor Quirrell. “But the Muggles seem to be dragging their feet on the one project which might have let wizardkind escape this planet before they blow it up.”
+—~Loty kosmiczne — odparł profesor Quirrell. — Tyle że mugole jakoś się ociągają akurat z tym jednym przedsięwzięciem, które dałoby może czarodziejom szansę uciec z tej planety, zanim mugole ją wysadzą.
 
-Harry nodded. “I’m a big fan of the space programme too. At least we have that much in common.”
+Harry pokiwał głową.
+\dial Ja też jestem wielkim fanem programu kosmicznego. Przynajmniej to nas łączy.
 
-Professor Quirrell looked at Harry. Something flickered in the professor’s eyes. “I will have your word, your promise and your oath never to speak of what follows.”
+Profesor Quirrell spojrzał na Harry’ego i coś mignęło mu w oczach.
+\dial Żądam od pana słowa, obietnicy i przysięgi, że nigdy nikomu pan nie powie o tym, co teraz nastąpi.
 
-“You have it,” Harry said immediately.
+—~Przysięgam — odparł natychmiast Harry.
 
-“See to it that you keep your oath or you will not like the results,” said Professor Quirrell. “I will now cast a rare and powerful spell, not on you, but on the classroom around us. Stand still, so that you do not touch the boundaries of the spell once it has been cast. You must not interact with the magic which I am maintaining. Look only. Otherwise I will end the spell.” Professor Quirrell paused. “And try not to fall over.”
+—~Proszę tej przysięgi dotrzymać, bo inaczej skutki się panu nie spodobają — powiedział profesor Quirrell. — Rzucę teraz rzadkie i potężne zaklęcie, nie na pana, tylko na klasę wokół nas. Proszę stać nieruchomo, żeby po rzuceniu zaklęcia nie dotknąć jego granic. Nie wolno panu w żaden sposób oddziaływać na magię, którą będę podtrzymywał. Tylko patrzeć. Inaczej przerwę zaklęcie. — Profesor Quirrell zamilkł na chwilę. — I niech się pan postara nie przewrócić.
 
-Harry nodded, puzzled and anticipatory.
+Harry, zdziwiony, kiwnął głową i czekał w napięciu.
 
-Professor Quirrell raised his wand and said something that Harry’s ears and mind couldn’t grasp at all, words that bypassed awareness and vanished into oblivion.
+Profesor Quirrell uniósł różdżkę i powiedział coś, czego Harry nie zdołał uchwycić ani uchem, ani umysłem, słowa, które omijały świadomość i przepadały w niepamięci.
 
-The marble in a short radius around Harry’s feet stayed constant. All the other marble of the floor vanished, the walls and ceilings vanished.
+W niewielkim promieniu wokół stóp Harry’ego marmur pozostał bez zmian. Cała reszta marmurowej posadzki zniknęła, zniknęły ściany i sklepienie.
 
-Harry stood on a small circle of white marble in the midst of an endless field of stars, burning terribly bright and unwavering. There was no Earth, no Moon, no Sun that Harry recognized. Professor Quirrell stood in the same place as before, floating in the midst of the star-field. The Milky Way was already visible as a great wash of light and it grew brighter as Harry’s vision adjusted to the darkness.
+Harry stał na małym krążku białego marmuru pośród bezkresnego pola gwiazd, płonących przeraźliwie jasno i niewzruszenie. Nie było Ziemi, nie było Księżyca, nie było Słońca, w każdym razie żadnego, które Harry by rozpoznał. Profesor Quirrell stał w tym samym miejscu co przedtem, unosząc się pośrodku gwiezdnego pola. Widać już było Drogę Mleczną, wielką smugę światła, która jaśniała coraz mocniej, w miarę jak wzrok Harry’ego przywykał do ciemności.
 
-The sight wrenched at Harry’s heart like nothing he had ever seen.
+Nic, co Harry w życiu widział, nie szarpnęło go tak za serce.
 
-“Are we…in space…?”
+—~Czy my… jesteśmy w kosmosie…?
 
-“No,” said Professor Quirrell. His voice was sad, and reverent. “But it is a true image.”
+—~Nie — powiedział profesor Quirrell ze smutkiem i nabożną czcią. — Ale to prawdziwy obraz.
 
-Tears came into Harry’s eyes. He wiped them away frantically, he would not miss this for some stupid water blurring his vision.
+Do oczu Harry’ego napłynęły łzy. Otarł je gorączkowo, nie zamierzał stracić z tego ani chwili przez jakąś głupią wodę, która mąciła mu wzrok.
 
-The stars were no longer tiny jewels set in a giant velvet dome, as they were in the night sky of Earth. Here there was no sky above, no surrounding sphere. Only points of perfect light against perfect blackness, an infinite and empty void with countless tiny holes through which shone the brilliance from some unimaginable realm beyond.
+Gwiazdy nie były już maleńkimi klejnotami osadzonymi w olbrzymiej aksamitnej kopule, jak na nocnym niebie Ziemi. Tutaj nie było nieba nad głową, nie było otaczającej sfery. Tylko punkty doskonałego światła na tle doskonałej czerni, nieskończona i pusta otchłań z niezliczonymi maleńkimi otworami, przez które przeświecał blask z jakiejś niewyobrażalnej krainy po drugiej stronie.
 
-In space, the stars \emph{looked} terribly, terribly, terribly far away.
+W kosmosie gwiazdy \emph{wyglądały} na strasznie, strasznie, strasznie dalekie.
 
-Harry kept on wiping his eyes, over and over.
+Harry wciąż ocierał oczy, raz za razem.
 
-“Sometimes,” Professor Quirrell said in a voice so quiet it almost wasn’t there, “when this flawed world seems unusually hateful, I wonder whether there might be some other place, far away, where I should have been. I cannot seem to imagine what that place might be, and if I can’t even imagine it then how can I believe it exists? And yet the universe is so very, very wide, and perhaps it might exist anyway? But the stars are so very, very far away. It would take a long, long time to get there, even if I knew the way. And I wonder what I would dream about, if I slept for a long, long time…”
+—~Czasami — odezwał się profesor Quirrell głosem tak cichym, że prawie go nie było — kiedy ten ułomny świat wydaje mi się wyjątkowo nienawistny, zastanawiam się, czy nie istnieje gdzieś daleko jakieś inne miejsce, w którym powinienem był się znaleźć. Jakoś nie potrafię sobie wyobrazić, czym mogłoby być to miejsce, a skoro nie umiem go sobie nawet wyobrazić, to jak mogę wierzyć, że istnieje? A jednak wszechświat jest tak bardzo, bardzo rozległy, więc może mimo wszystko istnieje? Tylko że gwiazdy są tak bardzo, bardzo daleko. Podróż tam trwałaby długo, bardzo długo, nawet gdybym znał drogę. I zastanawiam się, o czym bym śnił, gdybym spał przez długi, długi czas…
 
-Though it felt like sacrilege, Harry managed a whisper. “Please let me stay here awhile.”
+Choć wydawało się to świętokradztwem, Harry zdobył się na szept.
+\dial Proszę, niech mi pan pozwoli tu jeszcze chwilę zostać.
 
-Professor Quirrell nodded, where he stood unsupported against the stars.
+Profesor Quirrell, stojący bez żadnego oparcia na tle gwiazd, skinął głową.
 
-It was easy to forget the small circle of marble on which you stood, and your own body, and become a point of awareness which might have been still, or might have been moving. With all distances incalculable there was no way to tell.
+Łatwo było zapomnieć o małym marmurowym krążku pod nogami i o własnym ciele i stać się punktem świadomości, który może trwał w bezruchu, a może się poruszał. Żadnej odległości nie dało się oszacować, więc nie sposób było tego rozstrzygnąć.
 
-There was a time of no time.
+Nastał czas bez czasu.
 
-And then the stars vanished, and the classroom returned.
+A potem gwiazdy zniknęły i wróciła klasa.
 
-“I’m sorry,” said Professor Quirrell, “but we’re about to have company.”
+—~Przykro mi — powiedział profesor Quirrell — ale zaraz będziemy mieli towarzystwo.
 
-“It’s fine,” Harry whispered. “It was enough.” He would never forget this day, and not because of the unimportant things that had happened earlier. He would learn how to cast that spell if it was the last thing he ever learned.
+—~Nic nie szkodzi — wyszeptał Harry. — To wystarczyło. — Nigdy nie zapomni tego dnia, i to wcale nie z powodu mało ważnych rzeczy, które zdarzyły się wcześniej. Nauczy się rzucać to zaklęcie, choćby miała to być ostatnia rzecz, jakiej się w życiu nauczy.
 
-Then the heavy oaken doors of the classroom blasted off their hinges and skittered across the marble floor with a high-pitched shriek.
+Wtedy ciężkie dębowe drzwi klasy wystrzeliły z zawiasów i z przeraźliwym piskiem pomknęły po marmurowej posadzce.
 
-“\shout{Quirinus! How dare you!}”
+—~\shout{Quirinusie! Jak śmiesz!}
 
-Like a vast thundercloud, an ancient and powerful wizard blew into the room, a look of such incandescent rage upon his face that the stern look he had earlier turned upon Harry seemed like nothing.
+Do sali wpadł jak ogromna chmura burzowa sędziwy i potężny czarodziej z twarzą płonącą taką furią, że surowe spojrzenie, którym wcześniej obrzucił Harry’ego, było przy niej niczym.
 
-There was a wrench of disorientation in Harry’s mind as the part that wanted to run away screaming from the scariest thing it had ever seen ran away, rotating into place a part of him which could take the shock.
+Umysł Harry’ego gwałtownie się obrócił, aż zakręciło mu się w głowie: ta jego część, która chciała z wrzaskiem uciec od najstraszniejszej rzeczy, jaką w życiu widziała, uciekła, a na jej miejsce wskoczyła inna, zdolna znieść ten wstrząs.
 
-\emph{None} of Harry’s facets were happy about having their star-gazing interrupted. “Headmaster Albus Percival—” Harry started to say in icy tones.
+\emph{Żadne} z oblicz Harry’ego nie było zadowolone, że przerwano mu oglądanie gwiazd.
+\dial Dyrektorze Albusie Persiwalu… — zaczął Harry lodowatym tonem.
 
-\emph{Wham.} Professor Quirrell’s hand came down hard upon his desk. “\emph{Mr~Potter!}” barked Professor Quirrell. “This is the \emph{Headmaster of Hogwarts} and you are a mere student! You will address him appropriately!”
+\emph{Łup.} Profesor Quirrell z całej siły trzasnął dłonią w biurko.
+\dial \emph{Panie Potter!} — warknął. — To jest \emph{dyrektor Hogwartu}, a pan jest tylko uczniem! Proszę się do niego zwracać, jak należy!
 
-Harry looked at Professor Quirrell.
+Harry spojrzał na profesora Quirrella.
 
-Professor Quirrell was giving Harry a stern glare.
+Profesor Quirrell mierzył Harry’ego surowym wzrokiem.
 
-Neither of them smiled.
+Żaden z nich się nie uśmiechnął.
 
-Dumbledore’s long strides had come to a halt before where Harry stood in front of the dais and Professor Quirrell stood by his desk. The Headmaster stared in shock at both of them.
+Dumbledore, który nadchodził wielkimi krokami, zatrzymał się przed nimi: Harry stał u stóp podwyższenia, profesor Quirrell przy biurku. Dyrektor patrzył na nich obu w osłupieniu.
 
-“I’m sorry,” Harry said in meekly polite tones. “Headmaster, thank you for wanting to protect me, but Professor Quirrell did the right thing.”
+—~Przepraszam — powiedział Harry potulnym, uprzejmym tonem. — Panie dyrektorze, dziękuję, że chciał mnie pan chronić, ale profesor Quirrell postąpił słusznie.
 
-Slowly, Dumbledore’s expression changed from something that would vaporize steel into something merely angry. “I heard students saying that this man had you abused by older Slytherins! That he forbade you to defend yourself!”
+Jeszcze przed chwilą Dumbledore mógłby wzrokiem zamienić stal w parę, ale z wolna robił się już tylko gniewny.
+\dial Słyszałem, jak uczniowie mówili, że ten człowiek kazał starszym Ślizgonom znęcać się nad tobą! Że zabronił ci się bronić!
 
-Harry nodded. “He knew exactly what was wrong with me and he showed me how to fix it.”
+Harry pokiwał głową.
+\dial Doskonale wiedział, co jest ze mną nie tak, i pokazał mi, jak to naprawić.
 
-“Harry, \emph{what are you talking about?}”
+—~Harry, \emph{o czym ty mówisz?}
 
-“I was teaching him how to lose,” Professor Quirrell said dryly. “It’s an important life skill.”
+—~Uczyłem go przegrywać — wyjaśnił sucho profesor Quirrell. — To ważna życiowa umiejętność.
 
-It was apparent that Dumbledore still didn’t understand, but his voice had lowered in register. “Harry…” he said slowly. “If there’s any threat the Defence Professor has offered you to prevent you from complaining—”
+Dumbledore najwyraźniej wciąż nie rozumiał, ale mówił już ciszej.
+\dial Harry… — powiedział powoli. — Jeśli profesor obrony w jakikolwiek sposób ci zagroził, żebyś się nie poskarżył…
 
-\emph{You lunatic, after today of all days do you really think I—}
+\emph{Ty wariacie, akurat po dzisiejszym dniu naprawdę myślisz, że ja…}
 
-“Headmaster,” Harry said, trying to look abashed, “what’s wrong with me isn’t that I keep quiet about abusive professors.”
+—~Panie dyrektorze — powiedział Harry i spróbował zrobić zawstydzoną minę — to, co jest ze mną nie tak, akurat nie polega na tym, że siedzę cicho, kiedy nauczyciele znęcają się nad uczniami.
 
-Professor Quirrell chuckled. “Not perfect, Mr~Potter, but good enough for your first day. Headmaster, did you stay long enough to hear about the fifty-one points for Ravenclaw, or did you storm out as soon as you heard the first part?”
+Profesor Quirrell zachichotał.
+\dial Doskonałe to nie było, panie Potter, ale jak na pierwszy dzień wystarczy. Panie dyrektorze, czy wytrwał pan do pięćdziesięciu jeden punktów dla Ravenclawu, czy też wypadł pan jak burza zaraz po pierwszej części?
 
-A brief look of disconcertion crossed Dumbledore’s face, followed by surprise. “Fifty-one points for Ravenclaw?”
+Dumbledore przez chwilę wyglądał na zbitego z tropu, a potem na zaskoczonego.
+\dial Pięćdziesiąt jeden punktów dla Ravenclawu?
 
-Professor Quirrell nodded. “He wasn’t expecting them, but it seemed appropriate. Tell Professor McGonagall that I think the story of what Mr~Potter went through to earn back the lost points will do just as well to make her point. No, Headmaster, Mr~Potter didn’t tell me anything. It’s easy to see which part of today’s events are her work, just as I know that the final compromise was your own suggestion. Though I wonder how on Earth Mr~Potter was able to gain the upper hand over both Snape and you and then Professor McGonagall was able to gain the upper hand over him.”
+Profesor Quirrell skinął głową.
+\dial Nie spodziewał się ich, ale wydało mi się to stosowne. Proszę powiedzieć profesor McGonagall, że moim zdaniem opowieść o tym, co pan Potter musiał przejść, żeby odzyskać stracone punkty, równie dobrze posłuży za nauczkę, na której jej zależało. Nie, panie dyrektorze, pan Potter o niczym mi nie mówił. Łatwo dostrzec, która część dzisiejszych wydarzeń jest jej dziełem, tak jak wiem, że końcowy kompromis to pański pomysł. Zachodzę tylko w głowę, jakim cudem pan Potter wziął górę i nad Snape’em, i nad panem, a potem profesor McGonagall wzięła górę nad nim.
 
-Somehow Harry managed to control his face. Was it \emph{that} obvious to a real Slytherin?
+Harry’emu jakoś udało się zachować kamienną twarz. Czy dla prawdziwego Ślizgona było to \emph{aż tak} oczywiste?
 
-Dumbledore came closer to Harry, scrutinizing. “Your colour looks a little off, Harry,” the old wizard said. He peered closely at Harry’s face. “What did you have for lunch today?”
+Dumbledore podszedł bliżej i przyjrzał mu się badawczo.
+\dial Jakąś niezdrową masz cerę, Harry — powiedział stary czarodziej, z bliska wpatrując się w jego twarz. — Co dzisiaj jadłeś na obiad?
 
-“What?” Harry said, his mind wobbling in sudden confusion. Why would Dumbledore be asking about deep-fried lamb and thin-sliced broccoli when that was just about the \emph{last} probable cause of—
+—~Słucham? — spytał Harry, któremu nagle wszystko się w głowie pomieszało. Po co Dumbledore pyta o smażoną w głębokim tłuszczu jagnięcinę i cienko krojone brokuły, skoro to chyba \emph{ostatnia} rzecz, która mogłaby być przyczyną…
 
-The old wizard straightened up. “Never mind, then. I think you’re fine.”
+Stary czarodziej się wyprostował.
+\dial A, mniejsza o to. Myślę, że nic ci nie jest.
 
-Professor Quirrell coughed, loudly and deliberately. Harry looked at the professor, and saw that Professor Quirrell was staring sharply at Dumbledore.
+Profesor Quirrell odchrząknął, głośno i ostentacyjnie. Harry spojrzał na niego i zobaczył, że profesor świdruje Dumbledore’a wzrokiem.
 
-“\emph{Ah-hem!}” Professor Quirrell said again.
+—~\emph{Ekhm!} — chrząknął znowu profesor Quirrell.
 
-Dumbledore and Professor Quirrell locked eyes, and something seemed to pass between them.
+Dumbledore i profesor Quirrell spojrzeli sobie prosto w oczy i coś jakby między nimi przepłynęło.
 
-“If you don’t tell him,” Professor Quirrell said then, “I will, even if you fire me for it.”
+—~Jeśli pan mu nie powie — odezwał się wtedy profesor Quirrell — ja to zrobię, choćby miał mnie pan za to wyrzucić.
 
-Dumbledore sighed and turned back to Harry. “I apologize for invading your mental privacy, Mr~Potter,” the Headmaster said formally. “I had no purpose except to determine if Professor Quirrell had done the same.”
+Dumbledore westchnął i znów zwrócił się do Harry’ego.
+\dial Przepraszam za naruszenie prywatności pańskiego umysłu, panie Potter — powiedział oficjalnie dyrektor. — Chciałem jedynie ustalić, czy profesor Quirrell nie zrobił tego samego.
 
-\emph{What?}
+\emph{Co?}
 
-The confusion lasted just exactly as long as it took Harry to understand what had just happened.
+Osłupienie trwało dokładnie tyle, ile Harry potrzebował, żeby pojąć, co się właśnie stało.
 
-“\emph{You—!}”
+—~\emph{Jak pan…!}
 
-“Gently, Mr~Potter,” said Professor Quirrell. His face was hard, however, as he stared at Dumbledore.
+—~Spokojnie, panie Potter — powiedział profesor Quirrell. Sam jednak wpatrywał się w Dumbledore’a z zaciętą miną.
 
-“Legilimency is sometimes mistaken for common sense,” said the Headmaster. “But it leaves traces which another skilful Legilimens can detect. That was all I looked for, Mr~Potter, and I asked you an irrelevant question to ensure you wouldn’t think about anything important while I looked.”
+—~Legilimencja czasem bywa brana za zdrowy rozsądek — rzekł dyrektor. — Zostawia jednak ślady, które inny wprawny mistrz legilimencji potrafi wykryć. Tylko tego szukałem, panie Potter, a zapytałem o rzecz nieistotną, żeby w tym czasie nie pomyślał pan o niczym ważnym.
 
-“\emph{You should have asked first!}”
+—~\emph{Powinien pan był najpierw zapytać!}
 
-Professor Quirrell shook his head. “No, Mr~Potter, the Headmaster had some justification for his concerns, and had he asked for permission you would have thought of exactly those things you did not wish him to see.” Professor Quirrell’s voice grew sharper. “I am rather more concerned, Headmaster, that you saw no need to tell him afterwards!”
+Profesor Quirrell pokręcił głową.
+\dial Nie, panie Potter, dyrektor miał pewne powody do obaw, a gdyby poprosił o pozwolenie, pomyślałby pan właśnie o tym, czego nie chciałby mu pan pokazać. — Zaostrzył ton. — Znacznie bardziej niepokoi mnie, panie dyrektorze, że nie widział pan potrzeby, by powiedzieć mu o tym potem!
 
-“You have now made it more difficult to confirm his mental privacy on future occasions,” Dumbledore said. He favoured Professor Quirrell with a cold look. “Was that your intention, I wonder?”
+—~Przez ciebie trudniej będzie w przyszłości sprawdzić, czy nikt nie naruszył prywatności jego umysłu — powiedział Dumbledore i obdarzył profesora Quirrella chłodnym spojrzeniem. — Ciekaw jestem, czy taki właśnie miałeś zamiar.
 
-Professor Quirrell’s expression was implacable. “There are too many Legilimens in this school. I insist that Mr~Potter receive instruction in Occlumency. Will you permit me to be his tutor?”
+Profesor Quirrell był nieubłagany.
+\dial W tej szkole jest zbyt wielu mistrzów legilimencji. Nalegam, żeby pan Potter pobierał lekcje oklumencji. Czy pozwoli mi pan być jego nauczycielem?
 
-“Absolutely not,” Dumbledore said at once.
+—~W żadnym wypadku — odparł natychmiast Dumbledore.
 
-“I did not think so. Then since \emph{you} have deprived him of my free services, \emph{you} will pay for Mr~Potter’s tutoring by a licensed Occlumency instructor.”
+—~Tak też myślałem. Wobec tego, skoro to \emph{pan} pozbawił go moich darmowych usług, to \emph{pan} opłaci panu Potterowi lekcje u dyplomowanego nauczyciela oklumencji.
 
-“Such services do not come cheaply,” Dumbledore said, looking at Professor Quirrell in some surprise. “Although I do have certain connections—”
+—~Takie usługi nie są tanie — powiedział Dumbledore, patrząc na profesora Quirrella z pewnym zdziwieniem. — Choć mam pewne znajomości…
 
-Professor Quirrell shook his head firmly. “No. Mr~Potter will ask his account manager at Gringotts to recommend a neutral instructor. With respect, Headmaster Dumbledore, after the events of this morning I must protest you or your friends having access to Mr~Potter’s mind. I must also insist that the instructor have taken an Unbreakable Vow to reveal nothing, and that he agree to be Obliviated of each session immediately afterwards.”
+Profesor Quirrell stanowczo potrząsnął głową.
+\dial Nie. Pan Potter poprosi opiekuna swojego konta w Banku Gringotta, żeby polecił mu neutralnego nauczyciela. Z całym szacunkiem, panie dyrektorze Dumbledore, po tym, co zaszło dziś rano, muszę się sprzeciwić temu, by pan albo pańscy przyjaciele mieli dostęp do umysłu pana Pottera. Muszę też nalegać, by ten nauczyciel złożył Przysięgę Wieczystą, że niczego nie wyjawi, i zgodził się, by zaraz po każdej lekcji wymazywano mu ją z pamięci.
 
-Dumbledore was frowning. “Such services are \emph{extremely} expensive, as you well know, and I cannot help but wonder why \emph{you} deem them necessary.”
+Dumbledore marszczył brwi.
+\dial Takie usługi są \emph{niezwykle} kosztowne, jak dobrze wiesz, i trudno mi się nie zastanawiać, dlaczego to akurat \emph{ty} uważasz je za konieczne.
 
-“If it’s money that’s the problem,” Harry spoke up, “I have some ideas for making large amounts of money quickly—”
+—~Jeśli problemem są pieniądze — wtrącił Harry — mam parę pomysłów, jak szybko zarobić dużo pieniędzy…
 
-“Thank you Quirinus, your wisdom is now quite evident and I am sorry for disputing it. Your concern for Harry Potter does you credit, as well.”
+—~Dziękuję ci, Quirinusie, widzę już całą twoją mądrość i przepraszam, że w nią wątpiłem. Twoja troska o Harry’ego Pottera również przynosi ci chlubę.
 
-“You’re welcome,” said Professor Quirrell. “I hope you will not object if I go on making him a particular focus of my attentions.” Professor Quirrell’s face was now very serious, and very still.
+—~Nie ma za co — odparł profesor Quirrell. — Mam nadzieję, że nie będzie pan miał nic przeciwko temu, żebym nadal poświęcał mu szczególną uwagę. — Twarz miał teraz bardzo poważną i bardzo nieruchomą.
 
-Dumbledore looked at Harry.
+Dumbledore spojrzał na Harry’ego.
 
-“It is my own wish also,” Harry said.
+—~Ja też sobie tego życzę — powiedział Harry.
 
-“So that’s how it is to be…” the old wizard said slowly. Something strange passed across his face. “Harry…you must realize that if you choose this man as your teacher and your friend, your first mentor, then one way or another you will lose him, and the manner in which you lose him may or may not allow you to ever get him back.”
+—~A więc tak to ma być… — rzekł powoli stary czarodziej. Po jego twarzy przemknęło coś dziwnego. — Harry… musisz zdać sobie sprawę, że jeśli wybierzesz tego człowieka na swojego nauczyciela i przyjaciela, na swojego pierwszego mentora, to w taki czy inny sposób go utracisz, a od tego, jak go utracisz, może zależeć, czy kiedykolwiek będzie ci dane go odzyskać.
 
-That hadn’t occurred to Harry. But there \emph{was} that jinx on the Defence position…one which had apparently worked with perfect regularity for decades…
+O tym Harry nie pomyślał. Ale przecież na posadzie nauczyciela obrony \emph{ciążyła} klątwa… i od dziesięcioleci działała, zdaje się, jak w zegarku…
 
-“Probably,” said Professor Quirrell quietly, “but he will have the full use of me while I last.”
+—~Zapewne — powiedział cicho profesor Quirrell — ale póki mnie starczy, będzie mógł korzystać ze mnie do woli.
 
-Dumbledore sighed. “I suppose it is economical, at least, since as the Defence Professor you’re \emph{already} doomed in some unknown fashion.”
+Dumbledore westchnął.
+\dial Cóż, to chyba przynajmniej oszczędne rozwiązanie, skoro jako profesor obrony i tak \emph{już} jesteś skazany na zgubę, tylko nie wiadomo jaką.
 
-Harry had to work hard to suppress his expression as he realized what Dumbledore had actually been implying.
+Harry z trudem zapanował nad miną, kiedy dotarło do niego, co Dumbledore właściwie dał do zrozumienia.
 
-“I will inform Madam Pince that Mr~Potter is allowed to obtain books on Occlumency,” said Dumbledore.
+—~Powiadomię panią Pince, że panu Potterowi wolno wypożyczać książki o oklumencji — powiedział Dumbledore.
 
-“There is preliminary training which you must do on your own,” said Professor Quirrell to Harry. “And I do suggest that you hurry up on it.”
+—~Czekają pana ćwiczenia wstępne, które musi pan wykonać samodzielnie — zwrócił się profesor Quirrell do Harry’ego. — I naprawdę radzę się z nimi pospieszyć.
 
-Harry nodded.
+Harry skinął głową.
 
-“I’ll take my leave of you then,” said Dumbledore. He nodded to both Harry and Professor Quirrell, and departed, walking a bit slowly.
+—~Wobec tego was pożegnam — rzekł Dumbledore. Skinął głową Harry’emu i profesorowi Quirrellowi i odszedł dość powoli.
 
-“Can you cast the spell again?” Harry said the moment Dumbledore was gone.
+—~Może pan rzucić to zaklęcie jeszcze raz? — spytał Harry, gdy tylko Dumbledore zniknął.
 
-“Not today,” said Professor Quirrell quietly, “and not tomorrow either, I’m afraid. It takes a lot out of me to cast, though less to keep going, and so I usually prefer to maintain it as long as possible. This time I cast it on impulse. Had I thought, and realized we might be interrupted—”
+—~Nie dzisiaj — odparł cicho profesor Quirrell — i obawiam się, że jutro też nie. Rzucenie go wiele mnie kosztuje, podtrzymywanie już mniej, więc zwykle wolę utrzymywać je tak długo, jak się da. Tym razem rzuciłem je pod wpływem impulsu. Gdybym się zastanowił, gdybym pomyślał, że ktoś może nam przerwać…
 
-Dumbledore was now Harry’s least favourite person in the entire world.
+Nie było teraz na całym świecie osoby, którą Harry lubiłby mniej niż Dumbledore’a.
 
-They both sighed.
+Obaj westchnęli.
 
-“Even if I only ever see it once,” Harry said, “I will never stop being grateful to you.”
+—~Nawet jeśli miałbym to zobaczyć tylko ten jeden raz — powiedział Harry — nigdy nie przestanę być panu wdzięczny.
 
-Professor Quirrell nodded.
+Profesor Quirrell skinął głową.
 
-“Have you heard of the Pioneer programme?” Harry said. “They were probes that would fly by different planets and take pictures. Two of the probes would end up on trajectories that took them out of the Solar System and into interstellar space. So they put a golden plaque on the probes, with a picture of a man, and a woman, and showing where to find our Sun in the galaxy.”
+—~Słyszał pan o programie Pioneer? — spytał Harry. — To były sondy, które miały przelecieć obok różnych planet i zrobić im zdjęcia. Dwie z nich miały w końcu wejść na trajektorie, które wyprowadzą je poza Układ Słoneczny, w przestrzeń międzygwiezdną. Więc umieszczono na nich złote płytki, a na płytkach narysowano mężczyznę i kobietę i pokazano, jak znaleźć w galaktyce nasze Słońce.
 
-Professor Quirrell was silent for a moment, then smiled. “Tell me, Mr~Potter, can you guess what thought went through my mind when I finished assembling the thirty-seven items on the list of things I would never do as a Dark Lord? Put yourself in my shoes—imagine yourself in my place—and guess.”
+Profesor Quirrell milczał przez chwilę, po czym się uśmiechnął.
+\dial Zgadnie pan, panie Potter, jaka myśl przemknęła mi przez głowę, kiedy skończyłem układać listę trzydziestu siedmiu rzeczy, których nigdy bym nie zrobił jako Czarny Pan? Niech się pan postawi w moim położeniu, wyobrazi sobie, że jest na moim miejscu, i zgadnie.
 
-Harry imagined himself looking over a list of thirty-seven things not to do once he became a Dark Lord.
+Harry wyobraził sobie, że przegląda listę trzydziestu siedmiu rzeczy, których nie należy robić, kiedy już się zostanie Czarnym Panem.
 
-“You decided that if you had to follow the \emph{whole} list \emph{all} the time, there wouldn’t be much point in becoming a Dark Lord in the first place,” Harry said.
+—~Uznał pan, że gdyby trzeba było przestrzegać \emph{całej} listy przez \emph{cały} czas, to właściwie nie byłoby po co w ogóle zostawać Czarnym Panem — powiedział Harry.
 
-“\emph{Precisely},” said Professor Quirrell. He was grinning. “So I am going to violate rule two—which was simply ‘don’t brag’—and tell you about something I have done. I don’t see how the knowledge could do any harm. And I strongly suspect you would have figured it out anyway, once we knew each other well enough. Nonetheless…I shall have your oath never to speak of what I am about to tell.”
+—~\emph{Otóż to} — potwierdził profesor Quirrell, szeroko uśmiechnięty. — Zamierzam więc złamać zasadę numer dwa, która brzmiała po prostu „nie przechwalaj się”, i opowiedzieć panu o czymś, co zrobiłem. Nie widzę, w czym ta wiedza mogłaby komukolwiek zaszkodzić. Mocno zresztą podejrzewam, że i tak by się pan domyślił, gdy już byśmy się dostatecznie dobrze poznali. Mimo to… żądam od pana przysięgi, że nigdy nikomu pan nie powie o tym, co zaraz usłyszy.
 
-“You have it!” Harry had a feeling this was going to be \emph{really} good.
+—~Przysięgam! — Harry miał przeczucie, że to będzie coś \emph{naprawdę} dobrego.
 
-“I subscribe to a Muggle bulletin which keeps me informed of progress on space travel. I didn’t hear about Pioneer 10 until they reported its launch. But when I discovered that Pioneer 11 would also be leaving the Solar System forever,” Professor Quirrell said, his grin the widest that Harry had yet seen from him, “I sneaked into NASA, I did, and I cast a lovely little spell on that lovely golden plaque which will make it last a lot longer than it otherwise would.”
+—~Prenumeruję pewien mugolski biuletyn, z którego dowiaduję się, co nowego w lotach kosmicznych. O Pioneerze 10 dowiedziałem się dopiero wtedy, gdy podano, że wystartował. Ale kiedy odkryłem, że i Pioneer 11 na zawsze opuści Układ Słoneczny — mówił profesor Quirrell z najszerszym uśmiechem, jaki Harry dotąd u niego widział — zakradłem się do NASA, a jakże, i na tę śliczną złotą płytkę rzuciłem śliczne małe zaklęcie, dzięki któremu przetrwa o wiele dłużej, niż przetrwałaby bez niego.
 
 …
 
@@ -410,7 +440,7 @@ Harry imagined himself looking over a list of thirty-seven things not to do once
 
 …
 
-“Yes,” Professor Quirrell said, who now seemed to be standing around fifty feet taller, “I thought that was how you might react.”
+—~Tak — powiedział profesor Quirrell, który jakby urósł o jakieś piętnaście metrów — spodziewałem się, że może pan tak zareagować.
 
 …
 
@@ -418,42 +448,44 @@ Harry imagined himself looking over a list of thirty-seven things not to do once
 
 …
 
-“Mr~Potter?”
+—~Panie Potter?
 
-“…I can’t think of anything to say.”
+—~…Nie mam pojęcia, co powiedzieć.
 
-“{}‘You win’ seems appropriate,” said Professor Quirrell.
+—~„Wygrał pan” byłoby tu chyba na miejscu — podsunął profesor Quirrell.
 
-“You win,” Harry said immediately.
+—~Wygrał pan — powiedział natychmiast Harry.
 
-“See?” said Professor Quirrell. “We can only imagine what giant heap of trouble you would have landed in if you had been unable to say that.”
+—~Widzi pan? — rzekł profesor Quirrell. — Strach pomyśleć, w jak olbrzymie kłopoty by się pan wpakował, gdyby nie umiał pan tego powiedzieć.
 
-They both laughed.
+Obaj się roześmiali.
 
-A further thought occurred to Harry. “You didn’t add any extra information to the plaque, did you?”
+Harry’emu przyszła do głowy jeszcze jedna myśl.
+\dial Nie umieścił pan na płytce żadnych dodatkowych informacji, prawda?
 
-“Extra information?” said Professor Quirrell, sounding as if the idea had never occurred to him before and he was quite intrigued.
+—~Dodatkowych informacji? — powtórzył profesor Quirrell takim tonem, jakby ten pomysł nigdy dotąd nie przyszedł mu do głowy i bardzo go zaintrygował.
 
-Which made Harry rather suspicious, considering that it’d taken less than a minute for \emph{Harry} to think of it.
+Co wzbudziło w Harrym niejakie podejrzenia, skoro \emph{jemu} wystarczyła niecała minuta, żeby na to wpaść.
 
-“Maybe you included a holographic message like in \emph{Star Wars?}” said Harry. “Or…hm. A portrait seems to store a whole human brain’s worth of information…you couldn’t have added any extra mass to the probe, but maybe you could’ve turned an existing part into a portrait of yourself? Or you found a volunteer dying of a terminal illness, sneaked them into NASA, and cast a spell to make sure their \emph{ghost} ended up in the plaque—”
+—~Może dołączył pan wiadomość holograficzną, jak w \emph{Gwiezdnych wojnach?} — powiedział Harry. — Albo… hm. W portrecie mieści się chyba tyle informacji, ile w całym ludzkim mózgu… Masy sondy nie dało się zwiększyć, ale może przerobił pan którąś z istniejących części na swój portret? Albo znalazł pan ochotnika umierającego na nieuleczalną chorobę, przemycił go do NASA i rzucił zaklęcie, żeby jego \emph{duch} na pewno trafił do płytki…
 
-“Mr~Potter,” Professor Quirrell said, his voice suddenly sharp, “a spell requiring a human death would certainly be classified by the Ministry as Dark Arts, regardless of circumstances. Students should not be heard talking about such things.”
+—~Panie Potter — powiedział profesor Quirrell nagle ostrym głosem — zaklęcie wymagające śmierci człowieka Ministerstwo z pewnością uznałoby za czarną magię, niezależnie od okoliczności. Nikt nie powinien słyszeć, jak uczniowie rozmawiają o takich rzeczach.
 
-And the amazing thing about the way Professor Quirrell said it was how perfectly it maintained plausible deniability. It had been said in exactly the appropriate tone for someone who wasn’t willing to discuss such things and thought students should steer away from them. Harry honestly \emph{didn’t know} whether Professor Quirrell was just waiting to talk about it until after Harry had learned to protect his mind.
+Aż dziw, jak doskonałą możliwość wyparcia się wszystkiego zostawił sobie tymi słowami profesor Quirrell. Powiedział to dokładnie takim tonem, jakiego użyłby człowiek, który nie życzy sobie o tym dyskutować i uważa, że uczniowie powinni się od takich spraw trzymać z daleka. Harry naprawdę \emph{nie wiedział}, czy profesor Quirrell po prostu nie czeka z tą rozmową, aż Harry nauczy się chronić swój umysł.
 
-“Got it,” Harry said. “I won’t talk with anyone else about that idea.”
+—~Rozumiem — powiedział Harry. — Nikomu więcej nie wspomnę o tym pomyśle.
 
-“Please be discreet about the whole matter, Mr~Potter,” Professor Quirrell said. “I prefer to go through my life without attracting public notice. You will find nothing in the newspapers about Quirinus Quirrell until I decided it was time for me to teach Defence at Hogwarts.”
+—~Proszę o dyskrecję w całej tej sprawie, panie Potter — rzekł profesor Quirrell. — Wolę żyć tak, żeby nie zwracać na siebie powszechnej uwagi. W gazetach nie znajdzie pan niczego o Quirinusie Quirrellu sprzed dnia, w którym uznałem, że pora, bym zaczął uczyć obrony w Hogwarcie.
 
-That seemed a little sad, but Harry understood. Then Harry realized the implications. “So just how much awesome stuff \emph{have} you done that no-one else knows about—”
+Wydało się to trochę smutne, ale Harry rozumiał. A potem dotarło do niego, co z tego wynika.
+\dial To ile pan właściwie \emph{zrobił} niesamowitych rzeczy, o których nikt inny nie wie…
 
-“Oh, some,” said Professor Quirrell. “But I think that’s quite enough for today, Mr~Potter, I confess I am feeling a bit tired—”
+—~Och, parę — powiedział profesor Quirrell. — Ale na dziś chyba zupełnie wystarczy, panie Potter. Przyznaję, że czuję się trochę zmęczony…
 
-“I understand. And \emph{thank you}. For \emph{everything}.”
+—~Rozumiem. I \emph{dziękuję panu}. Za \emph{wszystko}.
 
-Professor Quirrell nodded, but he was leaning harder on his desk.
+Profesor Quirrell skinął głową, ale coraz ciężej opierał się o biurko.
 
-Harry quickly took his leave.
+Harry szybko się pożegnał.
 
 %  LocalWords:  arry

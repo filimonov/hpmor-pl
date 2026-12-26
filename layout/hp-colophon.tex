@@ -1,21 +1,31 @@
 \cleartorecto
+% translation/build.sh writes the version: gitinfo2 fails in a worktree, where .git is a file.
+\providecommand{\hpversion}{}
+\InputIfFileExists{tmp/hpversion.tex}{}{}
 {\null\vfil%
 \thispagestyle{empty}\noindent\rightskip=0pt plus 1fil\leftskip=0pt plus 1fil\parfillskip=0pt%
-\vbox{
-\parshape 1 0em 18em
+\vbox{\hsize=20em
 \noindent
-\leftskip=0pt\rightskip=0pt\parfillskip=0pt plus 1fil{}This book was
-formatted by fans of the story, and built on
-\today\ from version \gitFirstTagDescribe.
-The text was set in
-Huerta Tipografica's Alegreya type family.
-Chapter headings were set in Lumos, inspired by
-the display font used in the US editions of the Harry Potter books,
-drawn by Sarah McFalls.
-The book was typeset with \LaTeX, and the cover artwork was created with the GIMP.
-The source code can be found at \url{https://github.com/hpmor-book/hpmor/}.
+\leftskip=0pt\rightskip=0pt\parfillskip=0pt plus 1fil{}Tekst polski jest
+przekładem maszynowym: wykonała go sztuczna inteligencja, modele Claude firmy Anthropic z~udziałem modelu GPT firmy OpenAI.
+Powstał dla przyjemności, nie dla zysku, i nie jest na sprzedaż.
+Nie jest to przekład oficjalny ani autoryzowany.
+
+\medskip\noindent
+Polskie imiona, nazwy i zaklęcia, głosy bohaterów i styl opowieści wzorowano na siedmiu tomach
+„Harry’ego Pottera” w przekładzie Andrzeja Polkowskiego (wydawnictwo Media Rodzina);
+niektóre kwestie znane z tych książek przytoczono w jego brzmieniu.
+
+\medskip\noindent
+Skład opracowali miłośnicy tej opowieści; wydanie polskie złożono
+\today~r.\hpversion.
+Tekst złożono krojem Alegreya z pracowni Huerta Tipográfica,
+a tytuły rozdziałów krojem Lumos, który narysowała Sarah McFalls,
+wzorując się na liternictwie amerykańskich wydań książek o Harrym Potterze.
+Polskie znaki w kroju Lumos dodano na potrzeby tego wydania.
+Listy złożono krojem Charm z pracowni Cadson Demak.
+Książkę złożono w systemie \LaTeX, a okładkę przygotowano w programie GIMP.
+Kod źródłowy wydania angielskiego: \url{https://github.com/hpmor-book/hpmor/}.
 }\vskip\footskip%
 \vfil\vfil
 \newpage}
-
-%  LocalWords:  Huerta Tipografica's Alegreya McFalls
