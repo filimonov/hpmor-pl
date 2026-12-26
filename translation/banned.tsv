@@ -23,7 +23,7 @@
 \bWulfri[ck]\w*	use: Wulfryk (HP5)
 (?i)\bśmiechbat\w*	use: Chicherbata (Chicherbaty, Chicherbatę, Chicherbatą)
 \bHeroiczn\w+\s+Równouprawnieni\w+	use: Stowarzyszenie Heroicznej Emancypacji Czarownic Ambitnych
-(?i)\bbohaterkowsk\w+	use: heroiniczny (with "heroiczny" before it)
+(?i)\bbohaterkowsk\w+	use: heroiniczny (with “heroiczny” before it)
 \bChaoty(?:cy|k|ka|kowi|kiem|ku|ków|kom|kami|kach)\b	use: Chaotyczni, Chaotycznych
 \bSkok\w*\s+Chaosu\b	use: Chaotyczny Skok
 (?i)\bgenerał(?:a|owi|em|owie|ze)?\s+Chaosu\b	use: Generał Chaos, Generała Chaosa, Generałem Chaosem
@@ -145,8 +145,8 @@ chapter\{Shut\s+Up	use: Zamknij się i dokonaj niemożliwego
 (?i)\bwiarygodn\w+\s+(?:zaprzecz|wypier|wyprz)\w*	use: możliwość wyparcia się
 (?i)\bciasn\w+\s+dziurk\w+\s+od\s+klucza\b	use: wąska dziurka od klucza Czasu
 \bUdając\s+mądrego\b	use: Mędrkowanie (title)
-(?i)\bszczypt\w+\s+soli\b	use: z przymrużeniem oka (idiom "with a grain of salt")
-(?i)\bnisko\s+wisząc\w+\s+owoc\w*	use: to, co leży na wierzchu (idiom "low-hanging fruit")
-(?i)\bwchodzi\w*\s+w\s+buty\b	use: na czyimś miejscu (idiom "in someone's shoes")
-(?i)\bNotatka\s+dla\s+siebie\b	use: Zapamiętać: (Harry's "Note to self")
+(?i)\bszczypt\w+\s+soli\b	use: z przymrużeniem oka (idiom “with a grain of salt”)
+(?i)\bnisko\s+wisząc\w+\s+owoc\w*	use: to, co leży na wierzchu (idiom “low-hanging fruit”)
+(?i)\bwchodzi\w*\s+w\s+buty\b	use: na czyimś miejscu (idiom “in someone's shoes”)
+(?i)\bNotatka\s+dla\s+siebie\b	use: Zapamiętać: (Harry's “Note to self”)
 (?i)\bdesygnat\w*	use a word every reader knows
