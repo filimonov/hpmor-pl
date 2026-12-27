@@ -1263,7 +1263,7 @@ Places:
 
 Keep: Latin untouched. 75 is archaic and rhythmic and gives the true sense ("nothing above"); Harry's 94 version is a plausible mistranslation („Nie ma nic lepszego”). Dumbledore only says that it is not quite it.
 
-Polish: nihil supernum | Nie masz wybawcy dla wybawiciela… niczego nie masz nad sobą | Nie ma nic lepszego | To nie całkiem to znaczy [Latin untouched. 094 is Harry's mistranslation; do not correct it to the sense of 075.]
+Polish: nihil supernum | Nie ma wybawcy dla wybawiciela… nic nie ma nad nim | Nie ma nic lepszego | To nie całkiem to znaczy [Latin untouched. 094 is Harry's mistranslation; do not correct it to the sense of 075.]
 
 ### C94. The Peverells' line
 
