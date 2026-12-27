@@ -49,7 +49,7 @@ Narrator: „pan Crabbe”, „pan Goyle” u Harry’ego, „Vincent”, „Gre
 
 - (5) „No wiesz co!”
 - (5) „Miło poznać kogoś, kto zna swoje miejsce.”
-- (7) „Cóż za krotochwila”
+- (7) „Jakież to zabawne”
 - (19) „Harry! Przestań się ze mną droczyć!”
 - (47) „ona nie była śmierciożerczynią, ona z nikim nie walczyła, ona zawsze tylko kochała Ojca…”
 - (98) „Oświadczamy przeto, że ktokolwiek ośmielił się tak posłużyć dziedzicem Malfoyów, jest wrogiem rodu Malfoyów i wywrzemy na nim zemstę.”

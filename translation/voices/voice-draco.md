@@ -30,7 +30,7 @@ Edit within these limits. Settled wordings are in `agreed-*.tsv`; full voice she
 
 An eleven-year-old who has learnt a lord's part by heart. Long, smooth, ready-made sentences while he feels safe; short childish ones when he does not.
 
-- **Courtly formula**: „Doprawdy”, „Za pozwoleniem”, „ze szlachetnego i starożytnego rodu Malfoyów”, „Cóż za krotochwila”.
+- **Courtly formula**: „Doprawdy”, „Za pozwoleniem”, „ze szlachetnego i starożytnego rodu Malfoyów”, „Jakież to zabawne”.
 - **Quoted father**: „Jak mówi Ojciec…”, „Ojciec mówi, że…”. He quotes as others quote a textbook.
 - **Child**: „No wiesz co!”, „Głupi nie jestem!”, „DLACZEGOOOOO?”, „No, w każdym razie”. Keep these plain; do not raise the register.
 - **Contempt**: „Gryfoniedojdy”, „przygłupie”, „jest hańbą dla Salazara Slytherina”.
